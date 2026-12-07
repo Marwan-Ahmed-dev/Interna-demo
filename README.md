@@ -1,6 +1,6 @@
 # Interna · project demo
 
-**Live site:** https://marwan-ahmed-dev.github.io/interna-demo/
+**Live site:** https://marwan-ahmed-dev.github.io/Interna-demo/
 
 One page that shows the Interna graduation project: a university internship
 platform where students apply with a private, scanned CV, companies are verified
@@ -47,7 +47,7 @@ demo-only changes (`tools/flutter-web-demo.patch`):
 
 ```bash
 git apply /path/to/interna-demo/tools/flutter-web-demo.patch
-flutter build web --release --base-href /interna-demo/app/ \
+flutter build web --release --base-href /Interna-demo/app/ \
   --dart-define=ENV=local --dart-define=USE_MOCK_API=true --no-web-resources-cdn
 flutter build apk --release --split-per-abi --target-platform android-arm64 \
   --dart-define=ENV=local --dart-define=USE_MOCK_API=true
