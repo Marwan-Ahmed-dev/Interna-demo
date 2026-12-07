@@ -7,6 +7,7 @@
 <meta name="description" content="Interna is an internship platform for students, companies and the university. Try the Flutter app, walk through the admin console, open the Figma prototype and see how the team built it sprint by sprint.">
 <meta name="theme-color" content="#FFFFFF">
 <meta name="color-scheme" content="light">
+<script>document.documentElement.classList.add('js-anim')</script>
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
@@ -64,16 +65,21 @@
         </div>
       </div>
       <div class="hero-media">
-        <figure class="shot-browser" aria-hidden="true">
-          <div class="chrome"><i></i><i></i><i></i><span>Admin console · verification queue</span></div>
-          <img src="img/admin/02-verification.webp" srcset="img/admin/02-verification-960.webp 960w, img/admin/02-verification.webp 1440w" sizes="(min-width: 900px) 560px, 1px" alt="" width="1440" height="900" fetchpriority="high">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <figure class="desk" aria-hidden="true">
+          <div class="desk-bar"><i></i><i></i><i></i><span>Admin console · verification queue</span></div>
+          <img src="img/admin/02-verification.webp" srcset="img/admin/02-verification-960.webp 960w, img/admin/02-verification.webp 1440w" sizes="(min-width: 900px) 460px, 1px" alt="" width="1440" height="900" fetchpriority="high">
         </figure>
-        <figure class="device hero-phone p1">
-          <img src="img/app/welcome-804.webp" srcset="img/app/welcome-402.webp 402w, img/app/welcome-804.webp 804w, img/app/welcome-1206.webp 1206w" sizes="(min-width: 900px) 220px, 44vw" alt="Welcome screen of the Interna app" width="402" height="874" fetchpriority="high">
-        </figure>
-        <figure class="device hero-phone p2">
-          <img src="img/app/hr-dashboard-804.webp" srcset="img/app/hr-dashboard-402.webp 402w, img/app/hr-dashboard-804.webp 804w, img/app/hr-dashboard-1206.webp 1206w" sizes="44vw" alt="Company dashboard in the Interna app" width="402" height="874" loading="lazy">
-        </figure>
+        <div class="pos back">
+          <figure class="device">
+            <img src="img/app/hr-dashboard-804.webp" srcset="img/app/hr-dashboard-402.webp 402w, img/app/hr-dashboard-804.webp 804w, img/app/hr-dashboard-1206.webp 1206w" sizes="(min-width: 900px) 200px, 56vw" alt="Company dashboard in the Interna app" width="402" height="874" fetchpriority="high">
+          </figure>
+        </div>
+        <div class="pos front">
+          <figure class="device">
+            <img src="img/app/welcome-804.webp" srcset="img/app/welcome-402.webp 402w, img/app/welcome-804.webp 804w, img/app/welcome-1206.webp 1206w" sizes="(min-width: 900px) 220px, 60vw" alt="Welcome screen of the Interna app" width="402" height="874" fetchpriority="high">
+          </figure>
+        </div>
       </div>
       <ul class="facts" id="stats" aria-label="Project facts"></ul>
     </div>

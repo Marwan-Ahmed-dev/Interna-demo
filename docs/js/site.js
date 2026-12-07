@@ -10,6 +10,9 @@
     menuBtn.setAttribute('aria-expanded', open);
   });
   $$('#nav a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); }));
+  const closeMenu = () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  document.addEventListener('click', e => { if (nav.classList.contains('open') && !e.target.closest('#nav') && !e.target.closest('#menuBtn')) closeMenu(); });
 
   /* Sticky bar border and current section */
   const bar = $('#topbar');
@@ -102,8 +105,9 @@
   const preload = () => TOUR.forEach(s => { const i = new Image(); i.src = `img/admin/${s.img}${innerWidth < 900 ? '-960' : ''}.webp`; });
   if ('IntersectionObserver' in window) { const po = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { preload(); po.disconnect(); } }, {rootMargin: '600px'}); po.observe($('#admin')); } else preload();
   $('#tourDots').innerHTML = TOUR.map((_, i) => `<button aria-label="Step ${i + 1}" data-step="${i}"></button>`).join('');
-  function showStep(i) {
+  function showStep(i, animate) {
     ti = Math.max(0, Math.min(TOUR.length - 1, i));
+    if (animate) { const w = tImg.closest('.tour-img-wrap'), side = $('#tour').querySelector('.tour-side'); [w, side].forEach(el => { el.classList.remove('swap'); void el.offsetWidth; el.classList.add('swap'); }); }
     const s = TOUR[ti];
     tImg.srcset = `img/admin/${s.img}-960.webp 960w, img/admin/${s.img}.webp 1440w`; tImg.src = `img/admin/${s.img}.webp`; tImg.alt = s.t;
     $('#tourUrl').textContent = 'admin console ' + s.url;
@@ -118,15 +122,15 @@
     $('#tourNext').textContent = ti === TOUR.length - 1 ? 'Start again' : 'Next';
     $$('#tourDots button').forEach((b, k) => b.classList.toggle('on', k === ti));
   }
-  tHot.addEventListener('click', () => showStep(ti + 1));
-  $('#tourPrev').addEventListener('click', () => showStep(ti - 1));
-  $('#tourNext').addEventListener('click', () => showStep(ti === TOUR.length - 1 ? 0 : ti + 1));
-  $('#tourDots').addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (b) showStep(+b.dataset.step); });
+  tHot.addEventListener('click', () => showStep(ti + 1, true));
+  $('#tourPrev').addEventListener('click', () => showStep(ti - 1, true));
+  $('#tourNext').addEventListener('click', () => showStep(ti === TOUR.length - 1 ? 0 : ti + 1, true));
+  $('#tourDots').addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (b) showStep(+b.dataset.step, true); });
   document.addEventListener('keydown', e => {
     const r = $('#admin').getBoundingClientRect();
     if (r.top > innerHeight || r.bottom < 0) return;
-    if (e.key === 'ArrowRight') showStep(ti + 1);
-    if (e.key === 'ArrowLeft') showStep(ti - 1);
+    if (e.key === 'ArrowRight') showStep(ti + 1, true);
+    if (e.key === 'ArrowLeft') showStep(ti - 1, true);
   });
   showStep(0);
 
@@ -175,12 +179,13 @@
     const S = data.sprints;
     const allTasks = S.flatMap(s => s.tasks);
     const merged = data.prs.filter(p => p.merged).length;
-    $('#stats').innerHTML = [
+    countUp($('#stats'), [
       [S.length, 'sprints'], [allTasks.length, 'tasks on Notion'], [merged, 'merged pull requests'], [new Set(allTasks.map(t => t.owner).filter(Boolean)).size, 'people on the team']
-    ].map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join('');
+    ]);
     $('#sprintRail').innerHTML = S.map((s, i) => `<button class="sprint-btn" data-sprint="${i}"><b>${esc(s.name)}<span class="badge ${BADGE[s.status] || 'b-todo'}">${esc(s.status)}</span></b><span>${fmt(s.start)} – ${fmt(s.end)} · ${s.tasks.length} tasks</span></button>`).join('');
     const inRange = (d, s, e) => d >= s && d <= e;
     function showSprint(i) {
+      const d = $('#sprintDetail'); d.style.animation = 'none'; void d.offsetWidth; d.style.animation = '';
       $$('.sprint-btn').forEach((b, k) => b.classList.toggle('on', k === i));
       const s = S[i];
       const byOwner = {};
@@ -213,4 +218,73 @@
     if (data.prs.length > 8) { const mb = $('#prMore'); mb.hidden = false; mb.textContent = `Show all ${data.prs.length} pull requests`; mb.onclick = () => { $('#prList').innerHTML = data.prs.map(prHtml).join(''); mb.hidden = true; }; }
     $('#tlSource').textContent = `Data snapshot: ${fmt(data.generated)} 2026. Commit counts cover the backend, front-end-flutter and front-end-web branches; GitHub handles are shown as they appear on GitHub. The repository is private, so commit and pull request pages need access.`;
   }).catch(() => { $('#sprintDetail').innerHTML = '<p class="fine">Timeline data could not be loaded.</p>'; });
+
+  /* ---------- Motion ---------- */
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canObserve = 'IntersectionObserver' in window;
+
+  function countUp(list, items) {
+    list.innerHTML = items.map(([b, label]) => `<li><b data-count="${b}">${b}</b><span>${esc(label)}</span></li>`).join('');
+    if (reduceMotion || !canObserve) return;
+    const nums = $$('b[data-count]', list);
+    nums.forEach(n => { n.textContent = '0'; });
+    const io = new IntersectionObserver(es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      io.disconnect();
+      const t0 = performance.now(), dur = 1100;
+      const tick = now => {
+        const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        nums.forEach(n => { n.textContent = Math.round(+n.dataset.count * e); });
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }, {threshold: .4});
+    io.observe(list);
+  }
+
+  /* reveal on scroll: headings, cards, panels */
+  if (!reduceMotion && canObserve) {
+    const groups = [
+      ['.sec-head', 0],
+      ['#try .try-intro', 0], ['#try .role', 90],
+      ['#howto', 0],
+      ['#app .app-copy', 0], ['#app .phone-col', 120],
+      ['#tour', 0],
+      ['#figmaTabs', 0], ['.figma-frame', 80],
+      ['.gallery figure', 80],
+      ['#sprintRail', 0],
+      ['.arch', 0], ['.arch-stack', 0],
+      ['.link-row', 90],
+      ['.footer-in > *', 100]
+    ];
+    const ro = new IntersectionObserver(es => es.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); ro.unobserve(en.target); }
+    }), {rootMargin: '0px 0px -8% 0px', threshold: .08});
+    groups.forEach(([sel, step]) => $$(sel).forEach((el, i) => {
+      if (el.getBoundingClientRect().top < innerHeight * .9) return; // already on screen
+      el.classList.add('reveal');
+      if (step) el.style.setProperty('--d', (i * step) / 1000 + 's');
+      ro.observe(el);
+    }));
+  }
+
+  /* desktop hover tilt on the hero phones */
+  const heroMedia = $('.hero-media');
+  if (!reduceMotion && heroMedia && matchMedia('(hover:hover) and (min-width:901px)').matches) {
+    let raf = 0;
+    heroMedia.addEventListener('pointermove', e => {
+      const r = heroMedia.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        heroMedia.style.setProperty('--tx', (-x * 10).toFixed(1) + 'px');
+        heroMedia.style.setProperty('--ty', (-y * 8).toFixed(1) + 'px');
+        heroMedia.style.setProperty('--dx', (x * 6).toFixed(1) + 'px');
+        heroMedia.style.setProperty('--dy', (y * 5).toFixed(1) + 'px');
+      });
+    });
+    heroMedia.addEventListener('pointerleave', () => {
+      ['--tx', '--ty', '--dx', '--dy'].forEach(v => heroMedia.style.setProperty(v, '0px'));
+    });
+  }
 })();
