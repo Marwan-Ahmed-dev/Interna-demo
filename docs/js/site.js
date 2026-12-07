@@ -125,7 +125,7 @@
     {k:'web', label:'Student web', node:'4:7227', page:'104:1028', text:'Student web, desktop flow, with tablet and mobile breakpoints and the responsive navigation.'}
   ];
   const enc = s => encodeURIComponent(s);
-  const protoUrl = (f, host) => `https://${host}/proto/${FILE}/Int?node-id=${f.node.replace(':', '-')}&page-id=${enc(f.page)}&starting-point-node-id=${enc(f.node)}&scaling=scale-down&content-scaling=fixed`;
+  const protoUrl = (f, host) => `https://${host}/proto/${FILE}/Interna?node-id=${f.node.replace(':', '-')}&page-id=${enc(f.page)}&starting-point-node-id=${enc(f.node)}&scaling=scale-down&content-scaling=fixed`;
   let flow = FLOWS[0];
   $('#figmaTabs').innerHTML = FLOWS.map((f, i) => `<button role="tab" class="tab${i ? '' : ' active'}" data-flow="${f.k}">${f.label}</button>`).join('');
   function setFlow(k, load) {

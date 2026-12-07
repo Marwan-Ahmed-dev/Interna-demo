@@ -14,7 +14,7 @@ reports and the audit trail.
 | Try it as… | Entry points for the Student, HR and Admin roles. |
 | Mobile app | The Flutter app (`front-end-flutter`) compiled for the web and shown in a phone frame. It runs on the app's built-in mock data, so it needs no server. An Android APK of the same build can be downloaded with a QR code. |
 | Admin console | A guided tour of the React + Vite admin console (`front-end-web`), captured from the console running against the backend with the synthetic DEMO seed. |
-| Design | The clickable Figma prototype (Student, Company/HR, Admin, Student web) and the latest screens. |
+| Design | The clickable Figma prototype (Student, Company/HR, Admin, Student web), embedded from https://www.figma.com/design/q8b5sx9TlF0b1NStb7tAPx/Interna, and the latest screens. |
 | Timeline | Sprints, tasks per person (Notion) and commits / pull requests per GitHub handle. |
 | Architecture | Diagram of the apps, the FastAPI backend and PostgreSQL 16, with links to the API docs and the source. |
 
@@ -46,7 +46,7 @@ demo-only changes (`tools/flutter-web-demo.patch`):
    area.
 
 ```bash
-git apply /path/to/interna-demo/tools/flutter-web-demo.patch
+git apply /path/to/Interna-demo/tools/flutter-web-demo.patch
 flutter build web --release --base-href /Interna-demo/app/ \
   --dart-define=ENV=local --dart-define=USE_MOCK_API=true --no-web-resources-cdn
 flutter build apk --release --split-per-abi --target-platform android-arm64 \
