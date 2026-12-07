@@ -3,16 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Interna · Graduation Project Demo</title>
-<meta name="description" content="Interna is a university internship platform. Try the student and HR mobile app, tour the admin console, open the Figma prototype and see how the team built it, sprint by sprint.">
+<title>Interna · Internship platform, graduation project demo</title>
+<meta name="description" content="Interna is an internship platform for students, companies and the university. Try the Flutter app, walk through the admin console, open the Figma prototype and see how the team built it sprint by sprint.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<header class="topbar">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v8h4"/><path d="M18 9h2a2 2 0 0 1 2 2v11h-4"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="9" r="3"/><path d="M6 9v6M18 12c0 3-3 4-9 5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-chevl" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevr" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar" id="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="32" height="32"><span>interna</span></a>
-    <nav class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Interna, back to top"><img src="img/logo.png" alt="" width="28" height="28"><span>interna</span></a>
+    <nav class="nav" id="nav" aria-label="Sections">
       <a href="#try">Try it</a>
       <a href="#app">Mobile app</a>
       <a href="#admin">Admin console</a>
@@ -21,83 +45,94 @@
       <a href="#architecture">Architecture</a>
       <a href="#links">Links</a>
     </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="btn btn-primary btn-sm nav-cta" href="#app">Open the app</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="ic"><use href="#i-menu"/></svg></button>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero">
+<main id="main">
+  <section class="hero" id="top">
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <p class="eyebrow">Graduation project · 2026</p>
-        <h1>Internships that are <span class="grad">verified, private and fair</span>.</h1>
-        <p class="lead">Interna connects university students with verified companies. Students apply with a private, malware-scanned CV. Companies are checked by the university before they can post. Admins verify employers, handle reports and keep an audit trail.</p>
+        <p class="kicker">Graduation project · 2026</p>
+        <h1>Internships, checked by the university before anyone applies.</h1>
+        <p class="lead">Interna is an internship platform with three sides. Students browse openings and apply with a CV that is scanned before anyone opens it. Companies register and wait for the university to verify them before they can post. University admins review those companies, handle reports and keep an audit trail.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#try">Try the demo</a>
-          <a class="btn btn-ghost" href="#timeline">See how we built it</a>
+          <a class="btn btn-primary" href="#try">Try the demo <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-secondary" href="#timeline">How we built it</a>
         </div>
-        <ul class="stats" id="stats" aria-label="Project in numbers"></ul>
+        <ul class="facts" id="stats" aria-label="Project facts"></ul>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="mini-phone"><img src="img/app/student-home.webp" alt=""></div>
-        <div class="mini-browser"><div class="dots"><i></i><i></i><i></i></div><img src="img/admin/02-verification.webp" alt=""></div>
+      <div class="hero-media" aria-hidden="true">
+        <figure class="shot-browser">
+          <div class="chrome"><i></i><i></i><i></i><span>Admin console · verification queue</span></div>
+          <img src="img/admin/02-verification.webp" alt="" width="1440" height="900">
+        </figure>
+        <figure class="shot-phone">
+          <img src="img/app/student-home.webp" alt="" width="390" height="844">
+        </figure>
       </div>
     </div>
   </section>
 
   <section id="try" class="section">
-    <div class="wrap">
-      <h2>Try it as…</h2>
-      <p class="section-lead">Pick a role. Students and HR use the Flutter mobile app; administrators use the web console.</p>
-      <div class="roles">
-        <article class="role role-student">
-          <div class="role-ico">🎓</div>
-          <h3>Student</h3>
-          <p>Home, CV upload with scan status, profile, settings in English or Arabic, dark mode.</p>
-          <button class="btn btn-primary" data-launch="student">Open the student app</button>
-          <p class="hint">Runs in your browser on the app's built-in demo data.</p>
-        </article>
-        <article class="role role-hr">
-          <div class="role-ico">🏢</div>
-          <h3>HR / Company</h3>
-          <p>Company dashboard, verification status, HR join requests, internships and applications.</p>
-          <button class="btn btn-primary" data-launch="hr">Open the HR app</button>
-          <p class="hint">Same app, signed in with an HR demo address.</p>
-        </article>
-        <article class="role role-admin">
-          <div class="role-ico">🛡️</div>
-          <h3>Admin</h3>
-          <p>Company verification with a 5-point checklist, reports, users and suspension, and the audit log.</p>
-          <a class="btn btn-primary" href="#admin">Start the guided tour</a>
-          <p class="hint">Screens captured from the real admin console with synthetic demo data.</p>
-        </article>
+    <div class="wrap try-grid">
+      <div class="try-intro">
+        <p class="kicker">Try it</p>
+        <h2>Pick a role</h2>
+        <p class="section-lead">Students and HR use the Flutter app. University admins use the web console. Everything runs on demo data, so nothing you type leaves your browser.</p>
+        <div class="howto" id="howto">
+          <h3>How to try it</h3>
+          <ol>
+            <li><strong>Student or HR:</strong> press <em>Open</em> on the right. The app starts in the phone frame below. Press <em>Sign In</em> and use <code>student@university.edu</code> or <code>hr@company.example</code> with password <code>demo1234</code>. Any password works.</li>
+            <li><strong>On your phone:</strong> scan the QR code next to the app to install the Android APK, or open the app full screen.</li>
+            <li><strong>Admin:</strong> follow the guided tour. The arrow keys move between steps.</li>
+            <li><strong>Design and process:</strong> the Figma prototype, the sprint timeline and the architecture are further down.</li>
+          </ol>
+        </div>
       </div>
-      <div class="howto" id="howto">
-        <h3>How to try it, in one minute</h3>
-        <ol>
-          <li><strong>Mobile app (Student or HR):</strong> press one of the buttons above. The app opens in the phone frame under “The mobile app”. Press <em>Sign In</em> and use the demo account shown there: <code>student@university.edu</code> or <code>hr@company.example</code>, password <code>demo1234</code> (any password works).</li>
-          <li><strong>On your own phone:</strong> scan the QR code under “The mobile app” to install the Android APK, or use “Open full screen” on a phone.</li>
-          <li><strong>Admin console:</strong> follow the guided tour; use the arrow keys or the Next button.</li>
-          <li><strong>Design and process:</strong> “Design” has the clickable Figma prototype, “Timeline” shows who did what in each sprint, and “Architecture” shows how the parts connect.</li>
-        </ol>
-      </div>
+      <ul class="role-list">
+        <li class="role">
+          <img class="role-shot" src="img/app/student-home.webp" alt="Student home screen" width="390" height="844" loading="lazy">
+          <div class="role-body">
+            <h3><svg class="ic"><use href="#i-cap"/></svg>Student</h3>
+            <p>Home, internship listings, CV upload with scan status, profile, and settings in English or Arabic with dark mode.</p>
+            <button class="btn btn-primary btn-sm" data-launch="student">Open the student app <svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+        </li>
+        <li class="role">
+          <img class="role-shot" src="img/app/hr-internships.webp" alt="HR internships screen" width="390" height="844" loading="lazy">
+          <div class="role-body">
+            <h3><svg class="ic"><use href="#i-building"/></svg>HR / Company</h3>
+            <p>Company dashboard, verification status, HR join requests, internship postings and applications.</p>
+            <button class="btn btn-primary btn-sm" data-launch="hr">Open the HR app <svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+        </li>
+        <li class="role role-wide">
+          <img class="role-shot wide" src="img/admin/03b-approve-checklist.webp" alt="Admin approval checklist" width="1440" height="900" loading="lazy">
+          <div class="role-body">
+            <h3><svg class="ic"><use href="#i-shield"/></svg>University admin</h3>
+            <p>Company verification with a five-point checklist, student reports, account suspension and the audit log.</p>
+            <a class="btn btn-secondary btn-sm" href="#admin">Start the guided tour <svg class="ic"><use href="#i-arrow"/></svg></a>
+          </div>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section id="app" class="section alt">
+  <section id="app" class="section tint">
     <div class="wrap app-grid">
       <div class="app-copy">
-        <h2>The mobile app</h2>
-        <p class="section-lead">This is the real Flutter app from the <code>front-end-flutter</code> branch, compiled for the web. It runs on the app's own mock data layer, so nothing is sent to a server and nothing you type is stored.</p>
-        <div class="tabs" role="tablist">
+        <p class="kicker">Mobile app</p>
+        <h2>The Flutter app, running in your browser</h2>
+        <p class="section-lead">This is the real app from the <code>front-end-flutter</code> branch, compiled for the web. It uses the app's own mock data layer, so it works without the server and stores nothing.</p>
+        <div class="seg" role="tablist" aria-label="Demo account">
           <button role="tab" class="tab active" data-role-tab="student" aria-selected="true">Student</button>
           <button role="tab" class="tab" data-role-tab="hr" aria-selected="false">HR</button>
         </div>
         <div class="creds" id="creds"></div>
         <ol class="steps" id="appSteps"></ol>
-        <div class="note">
-          <strong>Demo build only.</strong> Two small changes were made in this web build and not in the team's branch: the CV picker uses the file name instead of a file path (browsers have no file paths), and signing in with an address that starts with <code>hr</code> opens the HR area of the mock data.
-        </div>
+        <p class="note"><svg class="ic"><use href="#i-info"/></svg><span><strong>Demo build.</strong> Two small changes exist only in this web build, not in the team's branch: the CV picker uses the file name, because browsers have no file paths, and an email that starts with <code>hr</code> opens the HR side of the mock data.</span></p>
         <div class="apk" id="apk"></div>
       </div>
       <div class="phone-col">
@@ -105,17 +140,17 @@
           <div class="phone-notch"></div>
           <div class="phone-screen">
             <div class="phone-cover" id="phoneCover">
-              <img src="img/logo.png" alt="" width="72" height="72">
-              <p>Interna mobile app</p>
-              <button class="btn btn-primary" id="phoneStart">Launch app</button>
-              <small>The first load takes a few seconds</small>
+              <img src="img/logo.png" alt="" width="56" height="56">
+              <p>Interna for Android, iOS and web</p>
+              <button class="btn btn-primary" id="phoneStart"><svg class="ic"><use href="#i-play"/></svg>Launch app</button>
+              <small>First load takes a few seconds</small>
             </div>
             <iframe id="phoneFrame" title="Interna mobile app" loading="lazy" allow="clipboard-write"></iframe>
           </div>
         </div>
         <div class="phone-actions">
-          <button class="link-btn" id="phoneReload">Restart app</button>
-          <a class="link-btn" href="app/" target="_blank" rel="noopener">Open full screen ↗</a>
+          <button class="link-btn" id="phoneReload"><svg class="ic"><use href="#i-refresh"/></svg>Restart app</button>
+          <a class="link-btn" href="app/" target="_blank" rel="noopener">Open full screen <svg class="ic"><use href="#i-ext"/></svg></a>
         </div>
       </div>
     </div>
@@ -123,13 +158,18 @@
 
   <section id="admin" class="section">
     <div class="wrap">
-      <h2>Admin console · guided tour</h2>
-      <p class="section-lead">The React + Vite admin console (<code>front-end-web</code> branch). Each screen below is a real capture of the console running against the backend with the project's synthetic demo seed. Click the glowing hotspot or use the arrows.</p>
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Admin console</p>
+          <h2>A guided tour of the admin console</h2>
+        </div>
+        <p class="section-lead">The React and Vite console from the <code>front-end-web</code> branch. Each step is a capture of the console running against the backend with the project's synthetic demo seed. Click the highlighted area or use the buttons.</p>
+      </div>
       <div class="tour" id="tour">
         <div class="tour-stage">
-          <div class="browser-bar"><div class="dots"><i></i><i></i><i></i></div><span class="url" id="tourUrl"></span></div>
+          <div class="chrome"><i></i><i></i><i></i><span class="url" id="tourUrl"></span></div>
           <div class="tour-img-wrap">
-            <img id="tourImg" alt="">
+            <img id="tourImg" alt="" width="1440" height="900">
             <button class="hotspot" id="tourHot" aria-label="Next step"></button>
           </div>
         </div>
@@ -138,134 +178,187 @@
           <h3 id="tourTitle"></h3>
           <p id="tourText"></p>
           <div class="tour-nav">
-            <button class="btn btn-ghost" id="tourPrev">← Back</button>
-            <button class="btn btn-primary" id="tourNext">Next →</button>
+            <button class="btn btn-secondary btn-sm" id="tourPrev"><svg class="ic"><use href="#i-chevl"/></svg>Back</button>
+            <button class="btn btn-primary btn-sm" id="tourNext">Next</button>
           </div>
           <div class="tour-dots" id="tourDots"></div>
         </aside>
       </div>
-      <p class="fine">Live sign-in is not offered here on purpose: admin accounts need MFA, and no admin password is ever published on this page.</p>
+      <p class="fine">There is no live admin sign-in on this page on purpose. Admin accounts need MFA, and no admin password is published here.</p>
     </div>
   </section>
 
-  <section id="design" class="section alt">
+  <section id="design" class="section tint">
     <div class="wrap">
-      <h2>Design · Figma prototype</h2>
-      <p class="section-lead">The screens and their states are designed and linked in Figma, in English and Arabic (RTL), including screens the apps have not built yet. Pick a flow to play the clickable prototype.</p>
-      <div class="tabs" role="tablist" id="figmaTabs"></div>
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Design</p>
+          <h2>The Figma prototype</h2>
+        </div>
+        <p class="section-lead">Every screen and state is designed and linked in Figma, in English and Arabic (right to left), including screens the apps have not built yet. Pick a flow to play it.</p>
+      </div>
+      <div class="seg" role="tablist" id="figmaTabs" aria-label="Prototype flow"></div>
       <div class="figma-frame">
         <div class="figma-cover" id="figmaCover">
+          <svg class="ic ic-lg"><use href="#i-pen"/></svg>
           <p id="figmaCoverText"></p>
-          <button class="btn btn-primary" id="figmaStart">Load prototype</button>
-          <a class="link-btn" id="figmaOpen" target="_blank" rel="noopener">Open in Figma ↗</a>
+          <div class="figma-actions">
+            <button class="btn btn-primary" id="figmaStart"><svg class="ic"><use href="#i-play"/></svg>Load prototype</button>
+            <a class="btn btn-secondary" id="figmaOpen" target="_blank" rel="noopener">Open in Figma <svg class="ic"><use href="#i-ext"/></svg></a>
+          </div>
         </div>
         <iframe id="figmaFrame" title="Interna Figma prototype" allowfullscreen loading="lazy"></iframe>
       </div>
-      <p class="fine">The prototype is public, no Figma account needed. If it does not load in your browser, use “Open in Figma” or look at the screenshots below.</p>
-      <h3 class="sub">Latest screens (Sprint 4 design pass)</h3>
+      <p class="fine">The file is public, so no Figma account is needed. If the embed does not load, use Open in Figma or the screens below.</p>
+      <h3 class="sub">Latest screens from the Sprint 4 design pass</h3>
       <div class="gallery">
-        <figure><img src="img/figma/01-student-applications.webp" alt="Student applications screens" loading="lazy"><figcaption>Student · apply, my applications, withdraw</figcaption></figure>
-        <figure><img src="img/figma/02-hr-applicants.webp" alt="HR applicants review screens" loading="lazy"><figcaption>HR · applicant review pipeline</figcaption></figure>
-        <figure><img src="img/figma/03-admin-roster.webp" alt="Admin university roster screens" loading="lazy"><figcaption>Admin · university roster and domains</figcaption></figure>
-        <figure><img src="img/figma/04-web-cv-and-nav.webp" alt="Student web CV and responsive navigation" loading="lazy"><figcaption>Web · My CV and responsive navigation</figcaption></figure>
+        <figure><img src="img/figma/01-student-applications.webp" alt="Student applications screens" loading="lazy" width="2125" height="890"><figcaption><b>Student</b> Apply, my applications, withdraw</figcaption></figure>
+        <figure><img src="img/figma/02-hr-applicants.webp" alt="HR applicants review screens" loading="lazy" width="2125" height="890"><figcaption><b>HR</b> Applicant review pipeline</figcaption></figure>
+        <figure><img src="img/figma/03-admin-roster.webp" alt="Admin university roster screens" loading="lazy" width="2768" height="630"><figcaption><b>Admin</b> University roster and email domains</figcaption></figure>
+        <figure><img src="img/figma/04-web-cv-and-nav.webp" alt="Student web CV and responsive navigation" loading="lazy" width="2317" height="830"><figcaption><b>Web</b> My CV and responsive navigation</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section id="timeline" class="section">
     <div class="wrap">
-      <h2>How we built it · sprint timeline</h2>
-      <p class="section-lead">Tasks come from the team's Notion boards; commits and pull requests come from the GitHub repository. Nothing here is estimated or made up.</p>
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Process</p>
+          <h2>Who did what, sprint by sprint</h2>
+        </div>
+        <p class="section-lead">Tasks come from the team's Notion boards. Commits and pull requests come from the GitHub repository. Nothing here is estimated.</p>
+      </div>
       <div class="sprint-rail" id="sprintRail"></div>
       <div id="sprintDetail"></div>
       <h3 class="sub">Pull requests</h3>
       <div class="pr-list" id="prList"></div>
-      <button class="btn btn-ghost more" id="prMore" hidden>Show all pull requests</button>
+      <button class="btn btn-secondary btn-sm more" id="prMore" hidden>Show all pull requests</button>
       <p class="fine" id="tlSource"></p>
     </div>
   </section>
 
-  <section id="architecture" class="section alt">
+  <section id="architecture" class="section tint">
     <div class="wrap">
-      <h2>Architecture</h2>
-      <p class="section-lead">One modular backend, two clients. Every client talks to the same versioned REST API.</p>
+      <div class="sec-head">
+        <div>
+          <p class="kicker">Architecture</p>
+          <h2>One backend, two clients</h2>
+        </div>
+        <p class="section-lead">The Flutter app and the admin console call the same versioned REST API. The backend owns the database, private file storage and outgoing email.</p>
+      </div>
       <div class="arch">
-        <svg viewBox="0 0 960 520" role="img" aria-labelledby="archTitle archDesc" class="arch-svg">
+        <svg viewBox="0 0 960 500" role="img" aria-labelledby="archTitle archDesc" class="arch-svg">
           <title id="archTitle">Interna architecture</title>
           <desc id="archDesc">A Flutter app for students and HR and a React admin console call a FastAPI backend over HTTPS. The backend uses SQLAlchemy and Alembic on PostgreSQL 16 hosted on Neon, private file storage with a malware scan step, and an email outbox.</desc>
           <defs>
-            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7a99"/></marker>
-            <linearGradient id="gApi" x1="0" x2="1"><stop offset="0" stop-color="#3480ef"/><stop offset="1" stop-color="#7457e3"/></linearGradient>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker>
           </defs>
           <g class="node">
-            <rect x="30" y="40" width="250" height="150" rx="18" class="box"/>
-            <text x="55" y="78" class="h">📱 Mobile app</text>
-            <text x="55" y="106" class="t">Flutter · Dart · BLoC</text>
-            <text x="55" y="130" class="t">Students &amp; HR · EN/AR (RTL)</text>
-            <text x="55" y="154" class="t">Android · iOS · Web</text>
-            <text x="55" y="176" class="m">branch front-end-flutter</text>
+            <rect x="20" y="40" width="260" height="150" rx="12" class="box"/>
+            <rect x="20" y="40" width="4" height="150" class="bar b-cyan"/>
+            <text x="44" y="76" class="h">Mobile app</text>
+            <text x="44" y="104" class="t">Flutter · Dart · BLoC</text>
+            <text x="44" y="128" class="t">Students and HR · EN / AR (RTL)</text>
+            <text x="44" y="152" class="t">Android · iOS · Web</text>
+            <text x="44" y="176" class="m">front-end-flutter</text>
           </g>
           <g class="node">
-            <rect x="30" y="300" width="250" height="150" rx="18" class="box"/>
-            <text x="55" y="338" class="h">🖥️ Admin console</text>
-            <text x="55" y="366" class="t">React · TypeScript · Vite</text>
-            <text x="55" y="390" class="t">Verification · reports · users</text>
-            <text x="55" y="414" class="t">MFA (TOTP) + recovery codes</text>
-            <text x="55" y="436" class="m">branch front-end-web</text>
+            <rect x="20" y="300" width="260" height="150" rx="12" class="box"/>
+            <rect x="20" y="300" width="4" height="150" class="bar b-violet"/>
+            <text x="44" y="336" class="h">Admin console</text>
+            <text x="44" y="364" class="t">React · TypeScript · Vite</text>
+            <text x="44" y="388" class="t">Verification · reports · users</text>
+            <text x="44" y="412" class="t">MFA (TOTP) and recovery codes</text>
+            <text x="44" y="436" class="m">front-end-web</text>
           </g>
           <g class="node">
-            <rect x="370" y="150" width="250" height="200" rx="18" fill="url(#gApi)"/>
-            <text x="395" y="190" class="h w">⚙️ Interna API</text>
-            <text x="395" y="218" class="t w">FastAPI · Python</text>
-            <text x="395" y="242" class="t w">SQLAlchemy 2 · Alembic</text>
-            <text x="395" y="266" class="t w">JWT sessions, server revocation</text>
-            <text x="395" y="290" class="t w">Roles: student · HR · admin</text>
-            <text x="395" y="314" class="t w">Audit log · rate limiting</text>
-            <text x="395" y="336" class="m w">branch backend · Render (staging)</text>
+            <rect x="370" y="140" width="250" height="220" rx="12" class="api"/>
+            <text x="394" y="180" class="h w">Interna API</text>
+            <text x="394" y="210" class="t w">FastAPI · Python</text>
+            <text x="394" y="234" class="t w">SQLAlchemy 2 · Alembic</text>
+            <text x="394" y="258" class="t w">JWT sessions, server revocation</text>
+            <text x="394" y="282" class="t w">Roles: student · HR · admin</text>
+            <text x="394" y="306" class="t w">Audit log · rate limiting</text>
+            <text x="394" y="338" class="m w">backend · Render (staging)</text>
           </g>
           <g class="node">
-            <rect x="700" y="40" width="230" height="120" rx="18" class="box db"/>
-            <text x="722" y="78" class="h">🐘 PostgreSQL 16</text>
-            <text x="722" y="106" class="t">Hosted on Neon</text>
-            <text x="722" y="130" class="t">Migrations via Alembic</text>
+            <rect x="710" y="30" width="230" height="120" rx="12" class="box"/>
+            <text x="732" y="68" class="h">PostgreSQL 16</text>
+            <text x="732" y="96" class="t">Hosted on Neon</text>
+            <text x="732" y="120" class="t">Migrations with Alembic</text>
           </g>
           <g class="node">
-            <rect x="700" y="200" width="230" height="120" rx="18" class="box"/>
-            <text x="722" y="238" class="h">🔒 Private files</text>
-            <text x="722" y="266" class="t">CV &amp; evidence quarantine</text>
-            <text x="722" y="290" class="t">ClamAV-oriented scan + retry</text>
+            <rect x="710" y="190" width="230" height="120" rx="12" class="box"/>
+            <text x="732" y="228" class="h">Private files</text>
+            <text x="732" y="256" class="t">CV and evidence quarantine</text>
+            <text x="732" y="280" class="t">Malware scan with retry</text>
           </g>
           <g class="node">
-            <rect x="700" y="360" width="230" height="120" rx="18" class="box"/>
-            <text x="722" y="398" class="h">✉️ Email</text>
-            <text x="722" y="426" class="t">Transactional outbox</text>
-            <text x="722" y="450" class="t">Sandbox (Mailtrap) in staging</text>
+            <rect x="710" y="350" width="230" height="120" rx="12" class="box"/>
+            <text x="732" y="388" class="h">Email</text>
+            <text x="732" y="416" class="t">Transactional outbox</text>
+            <text x="732" y="440" class="t">Sandbox inbox in staging</text>
           </g>
-          <path d="M280,115 C330,115 330,215 368,215" class="edge" marker-end="url(#arr)"/>
-          <path d="M280,375 C330,375 330,285 368,285" class="edge" marker-end="url(#arr)"/>
-          <text x="292" y="160" class="lbl">HTTPS · /api/v1</text>
-          <text x="292" y="345" class="lbl">HTTPS · /api/v1</text>
-          <path d="M620,200 C660,200 660,100 698,100" class="edge" marker-end="url(#arr)"/>
-          <path d="M620,250 L698,260" class="edge" marker-end="url(#arr)"/>
-          <path d="M620,300 C660,300 660,420 698,420" class="edge" marker-end="url(#arr)"/>
+          <path d="M280,115 C326,115 326,205 368,205" class="edge" marker-end="url(#arr)"/>
+          <path d="M280,375 C326,375 326,295 368,295" class="edge" marker-end="url(#arr)"/>
+          <text x="324" y="146" class="lbl" text-anchor="middle">HTTPS</text>
+          <text x="324" y="161" class="lbl" text-anchor="middle">/api/v1</text>
+          <text x="324" y="346" class="lbl" text-anchor="middle">HTTPS</text>
+          <text x="324" y="361" class="lbl" text-anchor="middle">/api/v1</text>
+          <path d="M620,190 C668,190 668,90 708,90" class="edge" marker-end="url(#arr)"/>
+          <path d="M620,250 L708,250" class="edge" marker-end="url(#arr)"/>
+          <path d="M620,310 C668,310 668,410 708,410" class="edge" marker-end="url(#arr)"/>
         </svg>
       </div>
+      <div class="arch-stack" aria-hidden="true">
+        <div class="tier two">
+          <div class="node-c c-cyan"><b>Mobile app</b><span>Flutter · students and HR · EN / AR</span><code>front-end-flutter</code></div>
+          <div class="node-c c-violet"><b>Admin console</b><span>React · TypeScript · Vite · MFA</span><code>front-end-web</code></div>
+        </div>
+        <div class="flow"><span>HTTPS · /api/v1</span></div>
+        <div class="node-c api"><b>Interna API</b><span>FastAPI · SQLAlchemy 2 · Alembic · JWT sessions · roles · audit log · rate limiting</span><code>backend · Render (staging)</code></div>
+        <div class="flow"></div>
+        <div class="tier three">
+          <div class="node-c"><b>PostgreSQL 16</b><span>Hosted on Neon</span></div>
+          <div class="node-c"><b>Private files</b><span>Quarantine and malware scan</span></div>
+          <div class="node-c"><b>Email</b><span>Transactional outbox</span></div>
+        </div>
+      </div>
       <div class="links" id="links">
-        <a class="link-card" href="https://interna-api-staging.onrender.com/docs" target="_blank" rel="noopener">
-          <strong>API docs (Swagger)</strong><span>Staging server on Render's free plan. It may be asleep or paused; the first load can take a minute.</span></a>
-        <a class="link-card" href="https://github.com/Marwan-Ahmed-dev/Interna" target="_blank" rel="noopener">
-          <strong>Source code on GitHub</strong><span>Private repository (branches backend, front-end-flutter, front-end-web). Access on request.</span></a>
-        <a class="link-card" href="https://www.figma.com/design/q8b5sx9TlF0b1NStb7tAPx/Interna?m=auto&amp;t=S1cZ6i2IInVu8ut8-1" target="_blank" rel="noopener">
-          <strong>Figma design file</strong><span>Design system, mobile and web screens, flows and specs.</span></a>
+        <a class="link-row" href="https://interna-api-staging.onrender.com/docs" target="_blank" rel="noopener">
+          <svg class="ic ic-box"><use href="#i-code"/></svg>
+          <span><strong>API docs (Swagger)</strong><small>Staging server on Render's free plan. It may be asleep or paused, so the first load can take a minute.</small></span>
+          <svg class="ic go"><use href="#i-ext"/></svg></a>
+        <a class="link-row" href="https://github.com/Marwan-Ahmed-dev/Interna" target="_blank" rel="noopener">
+          <svg class="ic ic-box"><use href="#i-git"/></svg>
+          <span><strong>Source code on GitHub</strong><small>Private repository with the backend, front-end-flutter and front-end-web branches. Access on request.</small></span>
+          <svg class="ic go"><use href="#i-ext"/></svg></a>
+        <a class="link-row" href="https://www.figma.com/design/q8b5sx9TlF0b1NStb7tAPx/Interna?m=auto&amp;t=S1cZ6i2IInVu8ut8-1" target="_blank" rel="noopener">
+          <svg class="ic ic-box"><use href="#i-pen"/></svg>
+          <span><strong>Figma design file</strong><small>Design system, mobile and web screens, flows and specs.</small></span>
+          <svg class="ic go"><use href="#i-ext"/></svg></a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="wrap">
-    <p><strong>Interna</strong> · university internship platform · graduation project, 2026.</p>
-    <p class="fine">All accounts, companies and people shown in the demo are synthetic test data. No real user data is published on this site.</p>
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><img src="img/logo.png" alt="" width="28" height="28"><span>interna</span></a>
+      <p>An internship platform for students, companies and the university. Graduation project, 2026.</p>
+      <p class="fine">All accounts, companies and people inside the demo are synthetic test data. No real user data is published on this site.</p>
+    </div>
+    <div class="team">
+      <h2 class="team-title">The team</h2>
+      <dl>
+        <div><dt>Backend</dt><dd>Marwan Ahmed<br>George Sherif<br>Nour Mohamed</dd></div>
+        <div><dt>Flutter app</dt><dd>Hamza<br>Marwan Ali</dd></div>
+        <div><dt>Admin web</dt><dd>Hana Abogabal<br>Roaa Mohamed</dd></div>
+        <div><dt>UI/UX design</dt><dd>Jumana Girgies<br>Nada Mohamed Ibrahim<br>Nour Magdy</dd></div>
+      </dl>
+    </div>
   </div>
 </footer>
 <script src="js/site.js"></script>

@@ -9,7 +9,20 @@
     const open = nav.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', open);
   });
-  $$('#nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+  $$('#nav a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); }));
+
+  /* Sticky bar border and current section */
+  const bar = $('#topbar');
+  const onScroll = () => bar.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  if ('IntersectionObserver' in window) {
+    const links = $$('#nav a');
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      links.forEach(a => a.classList.toggle('current', a.getAttribute('href') === '#' + en.target.id));
+    }), {rootMargin: '-45% 0px -50% 0px'});
+    ['try', 'app', 'admin', 'design', 'timeline', 'architecture'].forEach(id => $('#' + id) && io.observe($('#' + id)));
+  }
 
   /* ---------- Mobile app ---------- */
   const ROLES = {
@@ -39,7 +52,7 @@
     $$('[data-role-tab]').forEach(t => { const on = t.dataset.roleTab === role; t.classList.toggle('active', on); t.setAttribute('aria-selected', on); });
     $('#creds').innerHTML = [['Demo email', r.email], ['Password (any works)', r.password]].map(([k, v]) =>
       `<div class="cred"><div><small>${k}</small><code>${esc(v)}</code></div><button class="copy" data-copy="${esc(v)}">Copy</button></div>`).join('');
-    $('#appSteps').innerHTML = r.steps.map(s => `<li>${s}</li>`).join('');
+    $('#appSteps').innerHTML = r.steps.map(s => `<li><span>${s}</span></li>`).join('');
   }
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-copy]'); if (!b) return;
@@ -66,7 +79,7 @@
   fetch('downloads/apk.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(a => {
     if (!a) return;
     apkBox.innerHTML = `<div class="apk-card"><img src="${esc(a.qr)}" alt="QR code to download the Android APK"><div>
-      <strong>Android APK</strong><p>Scan to download, or <a href="${esc(a.file)}" download>download directly</a> (${esc(a.size)}).</p>
+      <strong><svg class="ic"><use href="#i-download"/></svg>Android APK</strong><p>Scan to download, or <a href="${esc(a.file)}" download>download directly</a> (${esc(a.size)}).</p>
       <p>${esc(a.note)}</p></div></div>`;
   }).catch(() => {});
 
@@ -101,7 +114,7 @@
       tHot.classList.remove('hidden');
     } else tHot.classList.add('hidden');
     $('#tourPrev').disabled = ti === 0;
-    $('#tourNext').textContent = ti === TOUR.length - 1 ? 'Start again' : 'Next →';
+    $('#tourNext').textContent = ti === TOUR.length - 1 ? 'Start again' : 'Next';
     $$('#tourDots button').forEach((b, k) => b.classList.toggle('on', k === ti));
   }
   tHot.addEventListener('click', () => showStep(ti + 1));
@@ -153,7 +166,7 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') $('.lightbox')?.remove(); });
 
   /* ---------- Timeline ---------- */
-  const COLORS = {'Backend':'#3480ef','Frontend (Flutter)':'#16a3a3','Frontend (Web)':'#e0662f','UI/UX':'#7457e3'};
+  const COLORS = {'Backend':'#2568D5','Frontend (Flutter)':'#0E7490','Frontend (Web)':'#C2410C','UI/UX':'#7457E3'};
   const BADGE = {'Done':'b-done','Active':'b-active','To Do':'b-todo','In Progress':'b-prog','In Review':'b-rev','Backlog':'b-todo'};
   const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', {day:'numeric', month:'short'});
   const initials = n => n.split(/\s+/).map(p => p[0]).slice(0, 2).join('').toUpperCase();
@@ -162,7 +175,7 @@
     const allTasks = S.flatMap(s => s.tasks);
     const merged = data.prs.filter(p => p.merged).length;
     $('#stats').innerHTML = [
-      [S.length, 'sprints so far'], [allTasks.length, 'Notion tasks'], [merged, 'merged pull requests'], ['425', 'Figma prototype frames']
+      [S.length, 'sprints'], [allTasks.length, 'tasks on Notion'], [merged, 'merged pull requests'], [new Set(allTasks.map(t => t.owner).filter(Boolean)).size, 'people on the team']
     ].map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join('');
     $('#sprintRail').innerHTML = S.map((s, i) => `<button class="sprint-btn" data-sprint="${i}"><b>${esc(s.name)}<span class="badge ${BADGE[s.status] || 'b-todo'}">${esc(s.status)}</span></b><span>${fmt(s.start)} – ${fmt(s.end)} · ${s.tasks.length} tasks</span></button>`).join('');
     const inRange = (d, s, e) => d >= s && d <= e;
@@ -182,9 +195,9 @@
       $('#sprintDetail').innerHTML = `
         <div class="sprint-goal"><b>Goal.</b> ${esc(s.goal)}<br><span class="fine">${done} of ${s.tasks.length} tasks done · source: ${esc(s.source)}</span></div>
         <div class="people">${people.map(([name, p]) => `
-          <div class="person"><header><div class="avatar" style="background:${COLORS[p.role] || '#8a94a8'}">${esc(initials(name))}</div>
+          <div class="person"><header><div class="avatar" style="background:${COLORS[p.role] || '#64748B'}">${esc(initials(name))}</div>
           <div><h4>${esc(name)}</h4><div class="role-tag">${esc(p.role || '')} · ${p.tasks.length} task${p.tasks.length > 1 ? 's' : ''}</div></div></header>
-          <ul>${p.tasks.map(t => `<li><span>${esc(t.title)}</span><span class="badge ${BADGE[t.status] || 'b-todo'}">${esc(t.status || '—')}</span></li>`).join('')}</ul></div>`).join('')}
+          <ul>${p.tasks.map(t => `<li><span>${esc(t.title)}</span><span class="badge ${BADGE[t.status] || 'b-todo'}">${esc(t.status || 'No status')}</span></li>`).join('')}</ul></div>`).join('')}
         </div>
         <div class="gh"><h4>GitHub activity, ${fmt(s.start)} – ${fmt(winEnd)}</h4>
           ${Object.keys(byHandle).length ? `<div class="gh-row">${Object.entries(byHandle).sort((a, b) => Object.values(b[1]).reduce((x, y) => x + y) - Object.values(a[1]).reduce((x, y) => x + y)).map(([h, br]) =>

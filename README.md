@@ -29,6 +29,7 @@ docs/                 GitHub Pages root (Settings → Pages → main, /docs)
   css/ js/            styles and page logic (no build step, no dependencies)
   data/timeline.json  sprint, task, commit and pull request data
   img/                admin tour captures, Figma exports, app screenshots
+  fonts/              Inter and Cairo (subsets, SIL Open Font License)
   app/                Flutter web build of the mobile app
   downloads/          Android APK (arm64) and its QR code
 tools/
