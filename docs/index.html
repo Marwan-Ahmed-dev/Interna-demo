@@ -19,6 +19,7 @@
       <a href="#design">Design</a>
       <a href="#timeline">Timeline</a>
       <a href="#architecture">Architecture</a>
+      <a href="#links">Links</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -70,6 +71,15 @@
           <a class="btn btn-primary" href="#admin">Start the guided tour</a>
           <p class="hint">Screens captured from the real admin console with synthetic demo data.</p>
         </article>
+      </div>
+      <div class="howto" id="howto">
+        <h3>How to try it, in one minute</h3>
+        <ol>
+          <li><strong>Mobile app (Student or HR):</strong> press one of the buttons above. The app opens in the phone frame under “The mobile app”. Press <em>Sign In</em> and use the demo account shown there: <code>student@university.edu</code> or <code>hr@company.example</code>, password <code>demo1234</code> (any password works).</li>
+          <li><strong>On your own phone:</strong> scan the QR code under “The mobile app” to install the Android APK, or use “Open full screen” on a phone.</li>
+          <li><strong>Admin console:</strong> follow the guided tour; use the arrow keys or the Next button.</li>
+          <li><strong>Design and process:</strong> “Design” has the clickable Figma prototype, “Timeline” shows who did what in each sprint, and “Architecture” shows how the parts connect.</li>
+        </ol>
       </div>
     </div>
   </section>
@@ -151,7 +161,7 @@
         </div>
         <iframe id="figmaFrame" title="Interna Figma prototype" allowfullscreen loading="lazy"></iframe>
       </div>
-      <p class="fine">If Figma asks you to sign in, the screenshots below show the latest screens, or use “Open in Figma”.</p>
+      <p class="fine">The prototype is public, no Figma account needed. If it does not load in your browser, use “Open in Figma” or look at the screenshots below.</p>
       <h3 class="sub">Latest screens (Sprint 4 design pass)</h3>
       <div class="gallery">
         <figure><img src="img/figma/01-student-applications.webp" alt="Student applications screens" loading="lazy"><figcaption>Student · apply, my applications, withdraw</figcaption></figure>
@@ -240,12 +250,12 @@
           <path d="M620,300 C660,300 660,420 698,420" class="edge" marker-end="url(#arr)"/>
         </svg>
       </div>
-      <div class="links">
+      <div class="links" id="links">
         <a class="link-card" href="https://interna-api-staging.onrender.com/docs" target="_blank" rel="noopener">
           <strong>API docs (Swagger)</strong><span>Staging server on Render's free plan. It may be asleep or paused; the first load can take a minute.</span></a>
         <a class="link-card" href="https://github.com/Marwan-Ahmed-dev/Interna" target="_blank" rel="noopener">
           <strong>Source code on GitHub</strong><span>Private repository (branches backend, front-end-flutter, front-end-web). Access on request.</span></a>
-        <a class="link-card" href="https://www.figma.com/design/q8b5sx9TlF0b1NStb7tAPx/Int" target="_blank" rel="noopener">
+        <a class="link-card" href="https://www.figma.com/design/q8b5sx9TlF0b1NStb7tAPx/Interna?m=auto&amp;t=S1cZ6i2IInVu8ut8-1" target="_blank" rel="noopener">
           <strong>Figma design file</strong><span>Design system, mobile and web screens, flows and specs.</span></a>
       </div>
     </div>
