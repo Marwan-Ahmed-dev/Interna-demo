@@ -1,0 +1,6 @@
+{
+ "file": "downloads/interna-android-arm64.apk",
+ "qr": "downloads/apk-qr.png",
+ "size": "20 MB",
+ "note": "Android 7.0+ on 64-bit ARM phones. Same demo build as above (built-in mock data, no server). Not from the Play Store, so Android will ask you to allow the install."
+}
