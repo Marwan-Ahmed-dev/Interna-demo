@@ -1,0 +1,1632 @@
+{
+ "generated": "2026-12-07",
+ "sprints": [
+  {
+   "id": "s1",
+   "name": "Sprint 1",
+   "start": "2026-10-12",
+   "end": "2026-10-25",
+   "status": "Done",
+   "source": "Notion (Interna workspace; task statuses as exported on 17 Nov 2026)",
+   "goal": "Foundations: app shells & navigation (Flutter + admin web), API contract, access rules, migrations, staging/CI, upload & email prototypes, journeys, EN/AR + RTL specs.",
+   "tasks": [
+    {
+     "title": "Build reusable widgets for loading, empty and error states",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Build navigation between the student and HR screens in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Define labels and screen layouts for different screen sizes",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design the core screen states for the app",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design navigation for the Flutter app and the admin panel",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Set up the staging environment and per-environment settings",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Write the API contract both apps build on",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Build a responsive admin panel layout",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "Done"
+    },
+    {
+     "title": "Connect the app to mock identity and catalog data",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Design reusable form components",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Map the student, HR and admin journeys",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Build shared identity and catalog models in Flutter",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Set up the base Flutter app structure for students and HR",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Support Arabic, English and RTL in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Define Arabic and English fonts and RTL/LTR behaviour",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Set up the backend CI pipeline",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Write the first copy for errors, validation and privacy",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Test one real login request from Flutter to the API",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Log the still-open decisions in the backlog",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Prototype email sending",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Define permission rules: what each role can see and do",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Prototype quarantine for uploaded files",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Write the database migrations and demo data",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "name": "Sprint 2",
+   "start": "2026-10-26",
+   "end": "2026-11-08",
+   "status": "Done",
+   "source": "Notion (Interna workspace; task statuses as exported on 17 Nov 2026)",
+   "goal": "Accounts & onboarding: registration, verification, login, reset, sessions, admin sign-in + MFA, profile/HR onboarding, private CV upload & scan, account status/suspension, validation with synthetic users.",
+   "tasks": [
+    {
+     "title": "Write clear error messages in Arabic and English",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Build login and password reset in the backend",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Connect student profile editing to the API",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Connect the email sandbox",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Save profile data and build HR join requests",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Session restore and expiry handling in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Build registration and email verification in the backend",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Review the session-restore experience in both apps",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Build the login and password reset screens in Flutter",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Server-side session revocation",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Private CV upload with scan status",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Replace a CV safely and test file-access denial",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Wire up the uploaded-file scan steps",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Review focus order and labels in both apps",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Build the registration and email verification screens in Flutter",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done"
+    },
+    {
+     "title": "Upload permissions and file-purpose checks",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Run the tests on PostgreSQL 16 instead of SQLite",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Admin MFA enrollment and enforcement in the backend",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done"
+    },
+    {
+     "title": "Design the student CV upload screens (upload, scan progress, result, retry)",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design the admin login + MFA screens for web",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design the Flutter auth screens (Welcome, Register, Verify, Login, Forgot, Reset, Session expired)",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design bilingual Welcome + Settings screens",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design the Student Profile screen",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Design the Student Home screen",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done"
+    },
+    {
+     "title": "Build and connect the admin login screen",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "To Do"
+    },
+    {
+     "title": "Build the MFA code screen at sign-in",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "To Do"
+    },
+    {
+     "title": "Build first-time MFA enrollment",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "To Do"
+    },
+    {
+     "title": "Build and connect the reports screen",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "In Review"
+    },
+    {
+     "title": "Set up the API client, session and route guard",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "To Do"
+    },
+    {
+     "title": "Build and connect the company verification requests screen",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "In Review"
+    },
+    {
+     "title": "Build the admin panel shell (sidebar, header, screen states)",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "In Review"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "name": "Sprint 3",
+   "start": "2026-11-17",
+   "end": "2026-11-30",
+   "status": "Done",
+   "source": "Notion (Sprint 3 board)",
+   "goal": "Company verification & thin publish (B5 M2 + thin M3): roster-bound affiliation, login throttling, scan retry/recovery & download gateway guards, company evidence upload, verification snapshots, HR join requests & membership/suspension, Flutter Web gate, Welcome/Settings (EN/AR), minimal publish. Exit: register -> demo review -> publish; stale approval and revoked download denied; T01/T09 basics pass.",
+   "tasks": [
+    {
+     "title": "Add status filtering and company data to the verification-request list",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-23"
+    },
+    {
+     "title": "Implement report details and decision-making",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-11-29"
+    },
+    {
+     "title": "Add the scan_failed status and retry on CV upload",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-11-28"
+    },
+    {
+     "title": "Add the student-number step and handle roster and suspension errors",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-11-25"
+    },
+    {
+     "title": "Write race tests and the Sprint 3 exit checklist (T01/T02/T09)",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-30"
+    },
+    {
+     "title": "Design users, the audit log, and recovery codes for admin",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-22"
+    },
+    {
+     "title": "Implement internship create, publish, and close for HR in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-11-29"
+    },
+    {
+     "title": "Design the missing states for the student internship catalog and details",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-26"
+    },
+    {
+     "title": "Implement the users and account-status screen (suspend / reactivate)",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-11-29"
+    },
+    {
+     "title": "Implement verification-request review and approve / reject",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-11-28"
+    },
+    {
+     "title": "Implement recovery codes for admin MFA",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-24"
+    },
+    {
+     "title": "Enable the Approved / Rejected tabs and real counts",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-11-27"
+    },
+    {
+     "title": "Improve scan-failure messages, retry, and accessibility",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-23"
+    },
+    {
+     "title": "Design company team members and HR membership revoke (EN/AR)",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-30"
+    },
+    {
+     "title": "Design company registration, evidence upload, and verification status (Flutter)",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-21"
+    },
+    {
+     "title": "Design the HR internship screens (draft / edit / publish / close)",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-21"
+    },
+    {
+     "title": "Build the admin audit-log read API",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-25"
+    },
+    {
+     "title": "Implement company registration, evidence upload, and verification status in Flutter",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-11-28"
+    },
+    {
+     "title": "Implement the audit log screen",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-11-30"
+    },
+    {
+     "title": "Implement recovery codes in the web app",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-11-28"
+    },
+    {
+     "title": "Return the reporter's identity and the listing title in the reports list",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-24"
+    },
+    {
+     "title": "Remove secret logging and fix logout",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-11-21"
+    },
+    {
+     "title": "Write EN/AR copy for Sprint 3 errors",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-23"
+    },
+    {
+     "title": "Rehearse database backup/restore and write the runbook",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-27"
+    },
+    {
+     "title": "Implement HR membership revoke",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-25"
+    },
+    {
+     "title": "Design the HR join request and representative approval",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-22"
+    },
+    {
+     "title": "Implement the HR join request and representative approval in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-11-27"
+    },
+    {
+     "title": "Design verification review and reports in the admin panel",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-11-21"
+    },
+    {
+     "title": "Implement scan retry and the scan_failed status",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-26"
+    },
+    {
+     "title": "Build the admin user-management API (list + details + reactivate)",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "name": "Sprint 4",
+   "start": "2026-12-06",
+   "end": "2026-12-20",
+   "status": "Active",
+   "source": "Notion (Sprint 4 board)",
+   "goal": "M3 Catalog/Search + CV Versions + Internship Revisions + Report Scaffold: student catalog search and filters, internship details screen, CV versioning, immutable internship revisions and HR material-edit flow, admin listing moderation, and Release 1 report submit/list scaffold.",
+   "tasks": [
+    {
+     "title": "Build admin internship-reports scaffold and incoming queue view",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "To Do",
+     "due": "2026-12-18"
+    },
+    {
+     "title": "Build catalog search and filter API (keyword, category, skill, location, work mode, pagination)",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "To Do",
+     "due": "2026-12-11"
+    },
+    {
+     "title": "Add Release 1 Report migration and submit/list API (required internship_id FK only, RESTRICT)",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "To Do",
+     "due": "2026-12-13"
+    },
+    {
+     "title": "Link report rows to target listing details and reporter metadata",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "To Do",
+     "due": "2026-12-19"
+    },
+    {
+     "title": "Design HR material-edit and revision confirmation flow",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "In Progress",
+     "due": "2026-12-09"
+    },
+    {
+     "title": "Audit Sprint 4 screens for keyboard focus, labels, and 360/1280 px layouts",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "To Do",
+     "due": "2026-12-14"
+    },
+    {
+     "title": "Write Sprint 4 integration and T04 acceptance tests (search, revisions, CV rules, report FK)",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "To Do",
+     "due": "2026-12-20"
+    },
+    {
+     "title": "Build admin listing-moderation API (close/archive posting with audit reason)",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "To Do",
+     "due": "2026-12-12"
+    },
+    {
+     "title": "Implement admin listing-moderation queue and close/archive actions",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "To Do",
+     "due": "2026-12-17"
+    },
+    {
+     "title": "Design student catalog search, filters, and empty/expired states",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "To Do",
+     "due": "2026-12-07"
+    },
+    {
+     "title": "Build student CV versions management UI (upload, replace, history, scan states)",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "To Do",
+     "due": "2026-12-16"
+    },
+    {
+     "title": "Implement HR internship edit and revision confirmation flow in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "To Do",
+     "due": "2026-12-18"
+    },
+    {
+     "title": "Implement CV versioning API (atomic current replacement, owner/clean checks, reuse gateway)",
+     "owner": "Nour Mohamed",
+     "role": "Backend",
+     "status": "To Do",
+     "due": "2026-12-13"
+    },
+    {
+     "title": "Design CV versions screen (current badge, history, replacement notice)",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "In Progress",
+     "due": "2026-12-08"
+    },
+    {
+     "title": "Connect admin moderation error, empty, loading, and access-denied states",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "To Do",
+     "due": "2026-12-18"
+    },
+    {
+     "title": "Design internship details screen and report-listing modal",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "To Do",
+     "due": "2026-12-08"
+    },
+    {
+     "title": "Design admin listing-moderation and internship-reports queue",
+     "owner": "Nada Mohamed Ibrahim",
+     "role": "UI/UX",
+     "status": "In Progress",
+     "due": "2026-12-09"
+    },
+    {
+     "title": "Build internship details screen and report-listing form in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "To Do",
+     "due": "2026-12-17"
+    },
+    {
+     "title": "Build student internship catalog, search, and multi-filter UI in Flutter",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "To Do",
+     "due": "2026-12-15"
+    },
+    {
+     "title": "Implement immutable InternshipRevision API and material-edit guards",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "To Do",
+     "due": "2026-12-12"
+    },
+    {
+     "title": "Remove the legacy HTTP and mock API services and move their tests to the Dio client",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "To Do",
+     "due": "2026-12-19"
+    }
+   ]
+  }
+ ],
+ "commits": [
+  {
+   "branch": "backend",
+   "date": "2026-12-07",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "be7dc34",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/be7dc342b067c6fe2cb9c8c814670e9033790713",
+   "msg": "Merge sprint 3 task 4: race tests and exit checklist (#29)",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-07",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "a65c3f3",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/a65c3f32ea5bc538c1c7c201b174b529bd0ca107",
+   "msg": "Merge branch backend into sprint 3 race tests branch",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-07",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "8941232",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/89412322bda1ff979e4176885bdd6798dc313749",
+   "msg": "Merge pull request #27 from Marwan-Ahmed-dev/feat/applications-and-roster-api",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "76da286",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/76da28637003d66d9083410af5aca38628686cd3",
+   "msg": "fix(applications): hide CV and cover letter from company before shortlist",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "dce327c",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/dce327cf7b0405e5d1738381b6044d58e30df077",
+   "msg": "chore: remove write-access probe",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "855e22a",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/855e22a645f0062d6683b6a285b57e62501696a4",
+   "msg": "chore: probe write access for PR #29",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "d1d395b",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/d1d395bd1e4239ed16bef27dd569db3ae8751376",
+   "msg": "docs: exit checklist T01.6/T02.7/T02.8, withdraw/restore contract and permissions",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "174f5d2",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/174f5d26a9eac1b6748eaa7b37839bf83e38b589",
+   "msg": "test(sprint3): race tests for duplicate student number, resubmit/withdraw, restore",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "eb26ccc",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/eb26ccc3371c12be0a7b9dadcfca68df57cea4f8",
+   "msg": "fix(auth): bind roster_entry_id at registration, refuse duplicate student numbers",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "ba51977",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/ba5197725081f99b4eb346de5d50b796f7ae70b0",
+   "msg": "feat(verification): withdraw and restore verification requests, resubmit race fix",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "28a426f",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/28a426ff5c69c0e9c04825216e50329a58eed91e",
+   "msg": "feat(verification): withdraw and restore verification requests, resubmit race fix",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "99f0925",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/99f0925966cdec68fc56f7b2f36bc1338ec358fe",
+   "msg": "docs: applications and university roster API notes",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "d1d5299",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/d1d529989f313b019ccf1bbb888d46551d71fb70",
+   "msg": "feat(roster): admin university domains and roster entries",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "093cdd4",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/093cdd481485e79b340a99b505a84c6b48ad778d",
+   "msg": "feat(applications): apply, withdraw and the company review pipeline",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-04",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "898f142",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/898f142066479f2bc611aecff31777934a7d6ef2",
+   "msg": "Backend: Sprint 3 audit fixes (scan retry, revoke codes, suspend guard, report removal, migrations) (#24)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-27",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "f9d1611",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/f9d1611643535576f71db2089e7a46e7b402faf3",
+   "msg": "Add staging test admin bootstrap and MFA allowlist exemption (#22)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-25",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "98b43cb",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/98b43cbc4c25c609b13a8f1ba0e94293ce06dff0",
+   "msg": "test: add Sprint 3 race tests and lock verification decisions (#21)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-25",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "697d377",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/697d37779fbcec3dba9951c5f962bedf33ddb520",
+   "msg": "feat(auth): add single-use MFA recovery codes for administrators (#20)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-25",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "995c3be",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/995c3be15906ab944399c81fbbd86d8760227771",
+   "msg": "feat(admin): add the read-only audit-log API (#19)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-25",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "0a00066",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/0a00066b19cadf267faabe46e93ec81bfb1e8f2e",
+   "msg": "fix(files): add the missing scan retry migration (#18)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-24",
+   "handle": "NourMohamed077",
+   "sha": "46f806e",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/46f806e3d8dccafcfde1855e3a94f9587b76eb6f",
+   "msg": "Rehearse database backup/restore and write the runbook",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-24",
+   "handle": "NourMohamed077",
+   "sha": "7ee7502",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/7ee7502958cde7b4c42f045c62e009c34c9553ec",
+   "msg": "Implement scan retry and the scan_failed status",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-24",
+   "handle": "NourMohamed077",
+   "sha": "8c9e6cd",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/8c9e6cdcd1bec832391fa72309451b01b3d68953",
+   "msg": "Implement HR membership revoke",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-21",
+   "handle": "george-sherif",
+   "sha": "bd36153",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/bd36153c5fd15f40785325de20279c76df7485b5",
+   "msg": "feat(backend): implement Sprint 3 admin APIs (B1, B2, B3)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-17",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "66b0333",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/66b033319dc85156eb9e2365fcaaf0a4b4babab0",
+   "msg": "fix(auth): don't count MFA step as failed login; add Retry-After (#17)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-16",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "c7987f7",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c7987f742f2c25e0cabfc73bfc3848115759ae8a",
+   "msg": "Fix failing endpoints, email dispatch and admin MFA (#16)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-13",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "aa18575",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/aa185759fe595b89e103b8cb982677219e095088",
+   "msg": "Fix verification approval test checklist after B5 merge (#15)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-13",
+   "handle": "jumanagirgies",
+   "sha": "866536c",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/866536c23fdc6232c3543a0d1e0d74df446e5950",
+   "msg": "Add B5 identity version migration, constraints, and DEMO seed (#10)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-13",
+   "handle": "jumanagirgies",
+   "sha": "b6d757d",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/b6d757d4b7b35cb6019d56e657055b6262b7df3c",
+   "msg": "feat(auth): enforce NFR04 login throttling per account and IP (#11)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-13",
+   "handle": "jumanagirgies",
+   "sha": "c304735",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c304735857c30d5953b09ed3e09a943bb4a9c687",
+   "msg": "feat(profile): add GET and PATCH /api/v1/me/profile for students (#12)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-13",
+   "handle": "jumanagirgies",
+   "sha": "88a8196",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/88a8196870ff0a92383223cc470575931e8336dc",
+   "msg": "docs(permissions): add B5 roles, permission matrix, and CV access rules (#13)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "8a93629",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/8a93629c63579a3320783d273a8d2aecf4ea7079",
+   "msg": "Use a valid staging email domain for the pilot university seed (#9)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "5941016",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/5941016ce2777d2ba000a37e225bb74bbb18094f",
+   "msg": "Add CORS configuration and idempotent pilot university seed (#8)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-07",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "ca7bde7",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/ca7bde7d4f60371c6a98f1c62b251fa8ccfec092",
+   "msg": "Sprint 2: admin MFA enrollment and PostgreSQL 16 acceptance",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-06",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "5c4089f",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/5c4089feeaadbdbe8bd200447c81e73c33e2b38e",
+   "msg": "chore(render): free plan for interna-api-staging in render.yaml",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-06",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "5419133",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/5419133e6e61363c870c24b748eb75a63034f17e",
+   "msg": "fix(backend): PR #4 follow-up — migration fail-closed, outbox, zero-cost Render storage",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-06",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "80493fc",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/80493fce329d67a89cac85c1d47fe318977e3669",
+   "msg": "Backend security: email escaping, outbox tokens, roster gate, encrypted student ids (#4)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-06",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "18dadba",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/18dadba283fe35dfd84ad3ad6c7f1320c808c6da",
+   "msg": "Sprint 1/2 backend gaps: email sandbox, roster, ClamAV scan, staging",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-04",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "7be49e2",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/7be49e25c3f6bed06b1b22d9702ce05161892565",
+   "msg": "Add root GitHub Actions CI and fix backend test/lint blockers (#1)",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-04",
+   "handle": "NourMohamed077",
+   "sha": "4c0c3fd",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/4c0c3fd2200d38262f0366707da100d0606fce6a",
+   "msg": "Email sendbox",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-04",
+   "handle": "NourMohamed077",
+   "sha": "8110f5c",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/8110f5c5d237d8204e2bd8f0aaa6089e748f01b8",
+   "msg": "Link the steps to check the uploaded files scan",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-04",
+   "handle": "NourMohamed077",
+   "sha": "2d4411b",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/2d4411bbff5813378f4d09144ca1d32849707c7b",
+   "msg": "Register and confirm emails",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-04",
+   "handle": "NourMohamed077",
+   "sha": "b219eea",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/b219eeaad777326098d209a5eb66d8033d4f4db1",
+   "msg": "Make prototype for sending emails",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-11-04",
+   "handle": "NourMohamed077",
+   "sha": "0350966",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/0350966786d70272def13d91facf994289ac249c",
+   "msg": "Preparing an Staging environment and CI pipeline for backend",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-10-31",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "9567a4c",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/9567a4c16bb04b9d4cbef2458a5cb71a062e0544",
+   "msg": "feat(backend): API contract, session revocation, upload quarantine, atomic CV replacement",
+   "merge": false
+  },
+  {
+   "branch": "backend",
+   "date": "2026-10-26",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "6ef1b02",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/6ef1b02d2df1ff6612bd399df6c2d208fb19c651",
+   "msg": "chore: initialize Interna repository",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ali-1",
+   "sha": "09cbe55",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/09cbe55b7566830e4170650addc28490190838c0",
+   "msg": "chore(android): use flutter.minSdkVersion",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-12-04",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "527dada",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/527dadafe95e0814573cf4538ac3ca702ab81e16",
+   "msg": "Flutter: run on the real API outside mock mode, and fix the Sprint 3 audit findings (#25)",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-30",
+   "handle": "Marwan-Ali-1",
+   "sha": "9319b8e",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/9319b8e91f03a6110e6a4c5d06c6f989488bed32",
+   "msg": "fix: audit sprint tasks, enforce route guards, and resolve navigation overlaps",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-30",
+   "handle": "hamzmo2117",
+   "sha": "9ba913b",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/9ba913b1a414eae584efcc1d4bebaa6c18953f44",
+   "msg": "HR Pages",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-26",
+   "handle": "Marwan-Ali-1",
+   "sha": "648bec6",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/648bec63d1ab0c611a0483dc7b50f3524168adaa",
+   "msg": "feat: implement student number validation and company verification onboarding",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-21",
+   "handle": "Marwan-Ali-1",
+   "sha": "c614f2a",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c614f2a96f95ef444ad2f099d5515bfe7f4f3fb9",
+   "msg": "fix(auth): remove sensitive token logging and send refresh_token on logout",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-13",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "50101c3",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/50101c3692e8d292d86c67d9890475b7af8f345a",
+   "msg": "fix(auth): unify API client, session handling, and audit hardening (#14)",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-11",
+   "handle": "hamzmo2117",
+   "sha": "8a05dd5",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/8a05dd572b539cf20eabc647df62216e96a8c9b8",
+   "msg": "Merge origin/front-end-flutter and integrate auth APIs with UI redesign",
+   "merge": true
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-11",
+   "handle": "hamzmo2117",
+   "sha": "1511b14",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/1511b14920f8e3690ea2db3f8a416ada4b644d8d",
+   "msg": "feat: complete UI redesign, localization, theme toggle, and CV viewer",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-11",
+   "handle": "Marwan-Ali-1",
+   "sha": "af7192f",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/af7192fbb9178e60167817b541a0d2cb5f74afb5",
+   "msg": "feat: integrate auth APIs, secure storage, and core UX enhancements",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-11",
+   "handle": "hamzmo2117",
+   "sha": "bec4871",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/bec4871ea58b005dd1f198e331b44c0a406ea217",
+   "msg": "save before refactor",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-11-11",
+   "handle": "Marwan-Ali-1",
+   "sha": "c4a2f39",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c4a2f390758b2ab6f7ca9335335c3e99f1c00bfb",
+   "msg": "feat: initialize project architecture and auth UI",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-12-05",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "5d8f2c2",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/5d8f2c2c0682453358853994283fd782789d84a1",
+   "msg": "feat(admin-web): enable Approved / Rejected verification tabs with real counts",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-12-04",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "fff2646",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/fff2646b4f1ae7a8e5b221bb45fc5d82f30006db",
+   "msg": "Admin console: real approval checklist, report removal, no fake MFA, suspend guard (#26)",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-12-03",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "1ce60e6",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/1ce60e64e45fa0ece68bbfa8014d99eca25d5708",
+   "msg": "feat(admin-web): add users, audit log and recovery-code screens (#23)",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-28",
+   "handle": "roaamohamed-hue",
+   "sha": "16d36a7",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/16d36a7c177f387f92711e5996140fcac09a19a7",
+   "msg": "1. Verification tabs with real API data 2. Reports connected to the real API 3. Detail screens matching Nada's",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-26",
+   "handle": "roaamohamed-hue",
+   "sha": "af0a5b3",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/af0a5b3e31696ea8412d3067e21fec534615a104",
+   "msg": "Merge branch 'front-end-web' of https://github.com/Marwan-Ahmed-dev/Interna into front-end-web",
+   "merge": true
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-17",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "142f8d7",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/142f8d75f00213e5bc850adefcc93b4cbb1ab5f4",
+   "msg": "feat(admin-web): unified admin console with MFA login, verification and reports",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-17",
+   "handle": "roaamohamed-hue",
+   "sha": "cbc1168",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/cbc1168a418b501aeafad2aa1672815018c22d01",
+   "msg": "feat(web): add interna-admin-console Vite app",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-17",
+   "handle": "roaamohamed-hue",
+   "sha": "dff8aed",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/dff8aed8280305083ac55638b160bff5d4d34729",
+   "msg": ".",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-17",
+   "handle": "roaamohamed-hue",
+   "sha": "4e462fe",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/4e462fe7b9a6c36eeb03008db7e4926beb8cb617",
+   "msg": "feat(web): add verification, reports and components screens",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-16",
+   "handle": "hanaabogabal-eng",
+   "sha": "4a1df30",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/4a1df309cdc7a63c9b6a1369a5af1beb3068f4bd",
+   "msg": ".",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-16",
+   "handle": "hanaabogabal-eng",
+   "sha": "1a73ce1",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/1a73ce1bb76f3a578778595888a08a3afe7e9b30",
+   "msg": "feat(web): add admin web Vite app and remove placeholders",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-09",
+   "handle": "roaamohamed-hue",
+   "sha": "e41f284",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/e41f28481064110f83df9f03f6458128646b53d6",
+   "msg": ".",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-09",
+   "handle": "roaamohamed-hue",
+   "sha": "15c40fb",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/15c40fb10be7a3c34b7de99a9e2f0dbe4b18a89e",
+   "msg": "feat(web): add responsive admin dashboard (HTML/CSS/JS) and docs",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-08",
+   "handle": "hanaabogabal-eng",
+   "sha": "c1948f4",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c1948f4fdacbd5f2fd7e931d92335b6b0ce8a84c",
+   "msg": ".",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-08",
+   "handle": "hanaabogabal-eng",
+   "sha": "15a6bfa",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/15a6bfa465c83babde30e136acc783a52fe99839",
+   "msg": "chore(web): add placeholder login page",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-11-06",
+   "handle": "roaamohamed-hue",
+   "sha": "625eb91",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/625eb9102a83ea7b5fa34e6080611e58d5a27ea9",
+   "msg": "Create Responsive Admin Dashboard_Documentation.pdf",
+   "merge": false
+  }
+ ],
+ "prs": [
+  {
+   "n": 29,
+   "title": "Sprint 3 task 4: race tests and exit checklist (T01.6, T02.7, T02.8)",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-07",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/29"
+  },
+  {
+   "n": 28,
+   "title": "feat(admin-web): enable Approved / Rejected verification tabs with real counts",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-05",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/28"
+  },
+  {
+   "n": 27,
+   "title": "Backend: applications pipeline (apply, withdraw, company review) and university roster admin",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-07",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/27"
+  },
+  {
+   "n": 26,
+   "title": "Admin console: real approval checklist, report removal, no fake MFA, suspend guard",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-04",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/26"
+  },
+  {
+   "n": 25,
+   "title": "Flutter: run on the real API outside mock mode, and fix the Sprint 3 audit findings",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-flutter",
+   "merged": "2026-12-04",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/25"
+  },
+  {
+   "n": 24,
+   "title": "Backend: Sprint 3 audit fixes (scan retry, revoke codes, suspend guard, report removal, migrations)",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-04",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/24"
+  },
+  {
+   "n": 23,
+   "title": "feat(admin-web): add users, audit log and recovery-code screens",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-03",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/23"
+  },
+  {
+   "n": 22,
+   "title": "Staging test admin: MFA-exempt allowlist and bootstrap",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-27",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/22"
+  },
+  {
+   "n": 21,
+   "title": "test: add Sprint 3 race tests and lock verification decisions",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-25",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/21"
+  },
+  {
+   "n": 20,
+   "title": "feat(auth): add single-use MFA recovery codes for administrators",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-25",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/20"
+  },
+  {
+   "n": 19,
+   "title": "feat(admin): add the read-only audit-log API",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-25",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/19"
+  },
+  {
+   "n": 18,
+   "title": "fix(files): add the missing scan retry migration",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-25",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/18"
+  },
+  {
+   "n": 17,
+   "title": "fix(auth): don't count MFA step as failed login; add Retry-After",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-17",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/17"
+  },
+  {
+   "n": 16,
+   "title": "Fix endpoint test failures (catalog, auth, verification, email, MFA)",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-16",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/16"
+  },
+  {
+   "n": 15,
+   "title": "Fix post-merge verification approval test checklist",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-13",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/15"
+  },
+  {
+   "n": 14,
+   "title": "fix(auth): unify API client, session handling, and audit hardening",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-flutter",
+   "merged": "2026-11-13",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/14"
+  },
+  {
+   "n": 13,
+   "title": "docs(permissions): add B5 roles, permission matrix, and CV access rules",
+   "author": "jumanagirgies",
+   "base": "backend",
+   "merged": "2026-11-13",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/13"
+  },
+  {
+   "n": 12,
+   "title": "feat(profile): add GET and PATCH /api/v1/me/profile for students",
+   "author": "jumanagirgies",
+   "base": "backend",
+   "merged": "2026-11-13",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/12"
+  },
+  {
+   "n": 11,
+   "title": "feat(auth): enforce NFR04 login throttling per account and IP",
+   "author": "jumanagirgies",
+   "base": "backend",
+   "merged": "2026-11-13",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/11"
+  },
+  {
+   "n": 10,
+   "title": "Add B5 identity version migration, constraints, and DEMO seed",
+   "author": "jumanagirgies",
+   "base": "backend",
+   "merged": "2026-11-13",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/10"
+  },
+  {
+   "n": 9,
+   "title": "Use a valid staging email domain for the pilot university seed",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/9"
+  },
+  {
+   "n": 8,
+   "title": "Add CORS and pilot university seed for staging integration",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/8"
+  },
+  {
+   "n": 7,
+   "title": "Sprint 2: Admin MFA enrollment + PostgreSQL 16 acceptance evidence",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-07",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/7"
+  },
+  {
+   "n": 6,
+   "title": "chore(render): free plan for interna-api-staging in render.yaml",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-06",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/6"
+  },
+  {
+   "n": 5,
+   "title": "fix(backend): PR #4 follow-up — migration fail-closed, outbox, zero-cost Render storage",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-06",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/5"
+  },
+  {
+   "n": 4,
+   "title": "Backend security: email escaping, outbox tokens, roster gate, encrypted student ids",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-06",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/4"
+  },
+  {
+   "n": 3,
+   "title": "Sprint 1/2 backend gaps: email sandbox, roster registration, ClamAV scan, staging",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-06",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/3"
+  },
+  {
+   "n": 2,
+   "title": "Rename graduation project folder to graduation-project",
+   "author": "Marwan-Ahmed-dev",
+   "base": "ui-ux",
+   "merged": "2026-11-05",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/2"
+  },
+  {
+   "n": 1,
+   "title": "Add GitHub Actions CI (Build, Lint, Tests) and enable branch protection setup",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-11-04",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/1"
+  }
+ ]
+}
