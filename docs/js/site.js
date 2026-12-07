@@ -80,7 +80,7 @@
     if (!a) return;
     apkBox.innerHTML = `<div class="apk-card"><img src="${esc(a.qr)}" alt="QR code to download the Android APK"><div>
       <strong><svg class="ic"><use href="#i-download"/></svg>Android APK</strong><p>Scan to download, or <a href="${esc(a.file)}" download>download directly</a> (${esc(a.size)}).</p>
-      <p>${esc(a.note)}</p></div></div>`;
+      <p>${esc(a.note)}</p><a class="dl" href="${esc(a.file)}" download><svg class="ic"><use href="#i-download"/></svg>Download the APK</a></div></div>`;
   }).catch(() => {});
 
   /* ---------- Admin tour ---------- */
@@ -99,12 +99,13 @@
   ];
   let ti = 0;
   const tImg = $('#tourImg'), tHot = $('#tourHot');
-  TOUR.forEach(s => { const i = new Image(); i.src = `img/admin/${s.img}.webp`; });
+  const preload = () => TOUR.forEach(s => { const i = new Image(); i.src = `img/admin/${s.img}${innerWidth < 900 ? '-960' : ''}.webp`; });
+  if ('IntersectionObserver' in window) { const po = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { preload(); po.disconnect(); } }, {rootMargin: '600px'}); po.observe($('#admin')); } else preload();
   $('#tourDots').innerHTML = TOUR.map((_, i) => `<button aria-label="Step ${i + 1}" data-step="${i}"></button>`).join('');
   function showStep(i) {
     ti = Math.max(0, Math.min(TOUR.length - 1, i));
     const s = TOUR[ti];
-    tImg.src = `img/admin/${s.img}.webp`; tImg.alt = s.t;
+    tImg.srcset = `img/admin/${s.img}-960.webp 960w, img/admin/${s.img}.webp 1440w`; tImg.src = `img/admin/${s.img}.webp`; tImg.alt = s.t;
     $('#tourUrl').textContent = 'admin console ' + s.url;
     $('#tourCount').textContent = `Step ${ti + 1} of ${TOUR.length}`;
     $('#tourTitle').textContent = s.t; $('#tourText').textContent = s.d;

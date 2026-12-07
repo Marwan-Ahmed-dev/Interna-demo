@@ -6,6 +6,7 @@
 <title>Interna · Internship platform, graduation project demo</title>
 <meta name="description" content="Interna is an internship platform for students, companies and the university. Try the Flutter app, walk through the admin console, open the Figma prototype and see how the team built it sprint by sprint.">
 <meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
@@ -61,17 +62,20 @@
           <a class="btn btn-primary" href="#try">Try the demo <svg class="ic"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-secondary" href="#timeline">How we built it</a>
         </div>
-        <ul class="facts" id="stats" aria-label="Project facts"></ul>
       </div>
-      <div class="hero-media" aria-hidden="true">
-        <figure class="shot-browser">
+      <div class="hero-media">
+        <figure class="shot-browser" aria-hidden="true">
           <div class="chrome"><i></i><i></i><i></i><span>Admin console · verification queue</span></div>
-          <img src="img/admin/02-verification.webp" alt="" width="1440" height="900">
+          <img src="img/admin/02-verification.webp" srcset="img/admin/02-verification-960.webp 960w, img/admin/02-verification.webp 1440w" sizes="(min-width: 900px) 560px, 1px" alt="" width="1440" height="900" fetchpriority="high">
         </figure>
-        <figure class="shot-phone">
-          <img src="img/app/student-home.webp" alt="" width="390" height="844">
+        <figure class="device hero-phone p1">
+          <img src="img/app/welcome-804.webp" srcset="img/app/welcome-402.webp 402w, img/app/welcome-804.webp 804w, img/app/welcome-1206.webp 1206w" sizes="(min-width: 900px) 220px, 44vw" alt="Welcome screen of the Interna app" width="402" height="874" fetchpriority="high">
+        </figure>
+        <figure class="device hero-phone p2">
+          <img src="img/app/hr-dashboard-804.webp" srcset="img/app/hr-dashboard-402.webp 402w, img/app/hr-dashboard-804.webp 804w, img/app/hr-dashboard-1206.webp 1206w" sizes="44vw" alt="Company dashboard in the Interna app" width="402" height="874" loading="lazy">
         </figure>
       </div>
+      <ul class="facts" id="stats" aria-label="Project facts"></ul>
     </div>
   </section>
 
@@ -84,7 +88,7 @@
         <div class="howto" id="howto">
           <h3>How to try it</h3>
           <ol>
-            <li><strong>Student or HR:</strong> press <em>Open</em> on the right. The app starts in the phone frame below. Press <em>Sign In</em> and use <code>student@university.edu</code> or <code>hr@company.example</code> with password <code>demo1234</code>. Any password works.</li>
+            <li><strong>Student or HR:</strong> press <em>Open</em> on a role card. The app starts in the phone frame below. Press <em>Sign In</em> and use <code>student@university.edu</code> or <code>hr@company.example</code> with password <code>demo1234</code>. Any password works.</li>
             <li><strong>On your phone:</strong> scan the QR code next to the app to install the Android APK, or open the app full screen.</li>
             <li><strong>Admin:</strong> follow the guided tour. The arrow keys move between steps.</li>
             <li><strong>Design and process:</strong> the Figma prototype, the sprint timeline and the architecture are further down.</li>
@@ -93,27 +97,40 @@
       </div>
       <ul class="role-list">
         <li class="role">
-          <img class="role-shot" src="img/app/student-home.webp" alt="Student home screen" width="390" height="844" loading="lazy">
+          <div class="role-media">
+            <figure class="device">
+              <img src="img/app/student-home-804.webp" srcset="img/app/student-home-402.webp 402w, img/app/student-home-804.webp 804w, img/app/student-home-1206.webp 1206w" sizes="200px" alt="Student home screen with CV status" width="402" height="874" loading="lazy" decoding="async">
+            </figure>
+          </div>
           <div class="role-body">
             <h3><svg class="ic"><use href="#i-cap"/></svg>Student</h3>
             <p>Home, internship listings, CV upload with scan status, profile, and settings in English or Arabic with dark mode.</p>
-            <button class="btn btn-primary btn-sm" data-launch="student">Open the student app <svg class="ic"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-primary" data-launch="student">Open the student app <svg class="ic"><use href="#i-arrow"/></svg></button>
           </div>
         </li>
         <li class="role">
-          <img class="role-shot" src="img/app/hr-internships.webp" alt="HR internships screen" width="390" height="844" loading="lazy">
+          <div class="role-media">
+            <figure class="device">
+              <img src="img/app/hr-internships-804.webp" srcset="img/app/hr-internships-402.webp 402w, img/app/hr-internships-804.webp 804w, img/app/hr-internships-1206.webp 1206w" sizes="200px" alt="Internship postings in the HR app" width="402" height="874" loading="lazy" decoding="async">
+            </figure>
+          </div>
           <div class="role-body">
             <h3><svg class="ic"><use href="#i-building"/></svg>HR / Company</h3>
             <p>Company dashboard, verification status, HR join requests, internship postings and applications.</p>
-            <button class="btn btn-primary btn-sm" data-launch="hr">Open the HR app <svg class="ic"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-primary" data-launch="hr">Open the HR app <svg class="ic"><use href="#i-arrow"/></svg></button>
           </div>
         </li>
         <li class="role role-wide">
-          <img class="role-shot wide" src="img/admin/03b-approve-checklist.webp" alt="Admin approval checklist" width="1440" height="900" loading="lazy">
+          <div class="role-media wide">
+            <figure class="browser-mini">
+              <div class="chrome"><i></i><i></i><i></i></div>
+              <img src="img/admin/03b-approve-checklist-960.webp" srcset="img/admin/03b-approve-checklist-960.webp 960w, img/admin/03b-approve-checklist.webp 1440w" sizes="(min-width: 900px) 360px, 90vw" alt="Approval checklist in the admin console" width="1440" height="900" loading="lazy" decoding="async">
+            </figure>
+          </div>
           <div class="role-body">
             <h3><svg class="ic"><use href="#i-shield"/></svg>University admin</h3>
             <p>Company verification with a five-point checklist, student reports, account suspension and the audit log.</p>
-            <a class="btn btn-secondary btn-sm" href="#admin">Start the guided tour <svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-secondary" href="#admin">Start the guided tour <svg class="ic"><use href="#i-arrow"/></svg></a>
           </div>
         </li>
       </ul>
@@ -169,7 +186,7 @@
         <div class="tour-stage">
           <div class="chrome"><i></i><i></i><i></i><span class="url" id="tourUrl"></span></div>
           <div class="tour-img-wrap">
-            <img id="tourImg" alt="" width="1440" height="900">
+            <img id="tourImg" alt="" width="1440" height="900" sizes="(min-width: 960px) 860px, 100vw" decoding="async">
             <button class="hotspot" id="tourHot" aria-label="Next step"></button>
           </div>
         </div>
@@ -212,10 +229,10 @@
       <p class="fine">The file is public, so no Figma account is needed. If the embed does not load, use Open in Figma or the screens below.</p>
       <h3 class="sub">Latest screens from the Sprint 4 design pass</h3>
       <div class="gallery">
-        <figure><img src="img/figma/01-student-applications.webp" alt="Student applications screens" loading="lazy" width="2125" height="890"><figcaption><b>Student</b> Apply, my applications, withdraw</figcaption></figure>
-        <figure><img src="img/figma/02-hr-applicants.webp" alt="HR applicants review screens" loading="lazy" width="2125" height="890"><figcaption><b>HR</b> Applicant review pipeline</figcaption></figure>
-        <figure><img src="img/figma/03-admin-roster.webp" alt="Admin university roster screens" loading="lazy" width="2768" height="630"><figcaption><b>Admin</b> University roster and email domains</figcaption></figure>
-        <figure><img src="img/figma/04-web-cv-and-nav.webp" alt="Student web CV and responsive navigation" loading="lazy" width="2317" height="830"><figcaption><b>Web</b> My CV and responsive navigation</figcaption></figure>
+        <figure><img src="img/figma/01-student-applications.webp" alt="Student applications screens" loading="lazy" decoding="async" width="2125" height="890"><figcaption><b>Student</b> Apply, my applications, withdraw</figcaption></figure>
+        <figure><img src="img/figma/02-hr-applicants.webp" alt="HR applicants review screens" loading="lazy" decoding="async" width="2125" height="890"><figcaption><b>HR</b> Applicant review pipeline</figcaption></figure>
+        <figure><img src="img/figma/03-admin-roster.webp" alt="Admin university roster screens" loading="lazy" decoding="async" width="2768" height="630"><figcaption><b>Admin</b> University roster and email domains</figcaption></figure>
+        <figure><img src="img/figma/04-web-cv-and-nav.webp" alt="Student web CV and responsive navigation" loading="lazy" decoding="async" width="2317" height="830"><figcaption><b>Web</b> My CV and responsive navigation</figcaption></figure>
       </div>
     </div>
   </section>
