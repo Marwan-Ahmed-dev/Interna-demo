@@ -1,0 +1,24 @@
+{
+  "user_id": "1f0d2f3a-8c5e-4a1f-9d2b-6f5c0a1b2c3d",
+  "display_name": "Mariam Hassan",
+  "university_id": "a1b2c3d4-e5f6-4a1b-8c9d-0e1f2a3b4c5d",
+  "university_code": "CUNI",
+  "student_number": "20230123",
+  "student_number_last4": "0123",
+  "major": "Computer Science",
+  "study_program": "Computer Science",
+  "study_year": 3,
+  "city": "Cairo",
+  "bio": "Computer Science student focusing on cross-platform mobile engineering.",
+  "graduation_year": 2027,
+  "profile_completed": true,
+  "profile_completed_at": "2026-10-02T10:00:00Z",
+  "university_verified_at": "2026-10-01T09:15:00Z",
+  "roster_matched_at": "2026-10-01T09:00:00Z",
+  "created_at": "2026-10-01T09:00:00Z",
+  "skills": [
+    "Flutter",
+    "Dart",
+    "REST APIs"
+  ]
+}

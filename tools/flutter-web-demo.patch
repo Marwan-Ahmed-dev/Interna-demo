@@ -1,0 +1,49 @@
+diff -ru a/lib/features/student/presentation/controllers/cv_upload_cubit.dart b/lib/features/student/presentation/controllers/cv_upload_cubit.dart
+--- a/lib/features/student/presentation/controllers/cv_upload_cubit.dart
++++ b/lib/features/student/presentation/controllers/cv_upload_cubit.dart
+@@ -1,3 +1,4 @@
++import 'package:flutter/foundation.dart' show kIsWeb;
+ import 'dart:io';
+ 
+ import 'package:file_picker/file_picker.dart';
+@@ -90,7 +91,7 @@
+       }
+ 
+       _isDemoMode = _useMock && !_hasExplicitRepository;
+-      _temporaryFilePath = file.path ?? 'mock/${file.name}';
++      _temporaryFilePath = kIsWeb ? 'mock/${file.name}' : (file.path ?? 'mock/${file.name}');
+ 
+       emit(CvFileSelected(
+         fileName: file.name,
+diff -ru a/lib/services/mock_api_service.dart b/lib/services/mock_api_service.dart
+--- a/lib/services/mock_api_service.dart
++++ b/lib/services/mock_api_service.dart
+@@ -16,6 +16,8 @@
+   final TokenStorageService tokenStorage;
+   ApiException? simulatedError;
+   RegisterRequest? _lastRegistrationRequest;
++  // Demo site build: sign in with an address that starts with "hr" to open the HR area.
++  static String _demoLoginEmail = '';
+ 
+   Future<Map<String, dynamic>> _loadMockJson(
+     String assetPath,
+@@ -111,6 +113,7 @@
+       throw simulatedError!;
+     }
+     UniversityRosterMockDataSource.checkLoginGuards(request);
++    _demoLoginEmail = request.email.trim().toLowerCase();
+     if (request.email.trim().isEmpty || request.password.isEmpty) {
+       throw const ApiException(
+         error: ErrorBody(
+@@ -250,6 +253,11 @@
+         'profile_completed': true,
+       },
+     );
++    if (_demoLoginEmail.startsWith('hr')) {
++      json['role'] = 'hr';
++      json['email'] = _demoLoginEmail;
++      json['full_name'] = 'Demo HR';
++    }
+     return UserOut.fromJson(json);
+   }
+ 

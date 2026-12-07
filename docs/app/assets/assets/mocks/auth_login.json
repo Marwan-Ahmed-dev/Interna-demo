@@ -1,0 +1,7 @@
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxZjBkMmYzYS04YzVlLTRhMWYtOWQyYi02ZjVjMGExYjJjM2QiLCJzaWQiOiI5YzJiMWEwZC0zZTRmLTVhNmItN2M4ZC05ZTBmMWEyYjNjNGQiLCJyb2xlIjoic3R1ZGVudCJ9.mockSignature",
+  "refresh_token": "3mP2nQ8xL0vYc5rT1wYb7dF0gH3jK9lP2sN4uV6xZ8aB0cD2eF4gH6jK8",
+  "token_type": "bearer",
+  "expires_in": 900,
+  "session_id": "9c2b1a0d-3e4f-5a6b-7c8d-9e0f1a2b3c4d"
+}

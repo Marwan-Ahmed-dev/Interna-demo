@@ -1,0 +1,31 @@
+{
+  "id": "3a2b1c0d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+  "title": "Flutter Mobile Intern",
+  "description": "Join the mobile team and ship features used by students.",
+  "category": "software",
+  "required_skills": [
+    "Flutter",
+    "Dart"
+  ],
+  "preferred_skills": [
+    "Firebase"
+  ],
+  "study_requirements": "Third or fourth year student.",
+  "location": "Cairo",
+  "work_mode": "hybrid",
+  "deadline_at": "2026-12-01T18:00:00Z",
+  "display_timezone": "Africa/Cairo",
+  "planned_start_date": "2027-01-10",
+  "planned_end_date": "2027-04-10",
+  "weekly_hours": 20,
+  "stipend_amount": 4000.0,
+  "stipend_currency": "EGP",
+  "state": "published",
+  "company": {
+    "id": "8b7a6c5d-4e3f-2a1b-0c9d-8e7f6a5b4c3d",
+    "display_name": "Nile Software"
+  },
+  "revision_no": 1,
+  "published_at": "2026-10-20T12:00:00Z",
+  "applications_count": 4
+}

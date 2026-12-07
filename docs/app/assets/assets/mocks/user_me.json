@@ -1,0 +1,10 @@
+{
+  "id": "1f0d2f3a-8c5e-4a1f-9d2b-6f5c0a1b2c3d",
+  "role": "student",
+  "state": "active",
+  "email": "student@university.edu",
+  "full_name": "Mariam Hassan",
+  "locale": "en",
+  "created_at": "2026-10-01T09:00:00Z",
+  "profile_completed": true
+}
