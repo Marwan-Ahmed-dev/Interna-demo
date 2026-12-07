@@ -36,7 +36,7 @@
     },
     {
      "title": "Design navigation for the Flutter app and the admin panel",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done"
     },
@@ -72,7 +72,7 @@
     },
     {
      "title": "Map the student, HR and admin journeys",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done"
     },
@@ -275,7 +275,7 @@
     },
     {
      "title": "Design the admin login + MFA screens for web",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done"
     },
@@ -293,7 +293,7 @@
     },
     {
      "title": "Design the Student Profile screen",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done"
     },
@@ -393,7 +393,7 @@
     },
     {
      "title": "Design users, the audit log, and recovery codes for admin",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done",
      "due": "2026-11-22"
@@ -449,7 +449,7 @@
     },
     {
      "title": "Design company team members and HR membership revoke (EN/AR)",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done",
      "due": "2026-11-30"
@@ -547,7 +547,7 @@
     },
     {
      "title": "Design verification review and reports in the admin panel",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "Done",
      "due": "2026-11-21"
@@ -614,7 +614,7 @@
     },
     {
      "title": "Audit Sprint 4 screens for keyboard focus, labels, and 360/1280 px layouts",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "To Do",
      "due": "2026-12-14"
@@ -691,7 +691,7 @@
     },
     {
      "title": "Design admin listing-moderation and internship-reports queue",
-     "owner": "Nada Mohamed Ibrahim",
+     "owner": "Nada Mohamed",
      "role": "UI/UX",
      "status": "In Progress",
      "due": "2026-12-09"
