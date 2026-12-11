@@ -86,15 +86,26 @@
       <p>${esc(a.note)}</p><a class="dl" href="${esc(a.file)}" download><svg class="ic"><use href="#i-download"/></svg>Download the APK</a></div></div>`;
   }).catch(() => {});
 
-  /* Site config (live admin URL, etc.) */
-  fetch('data/site.json').then(r => r.json()).then(cfg => {
-    const url = cfg.adminConsoleUrl;
-    if (!url) return;
-    ['#adminLive', '#adminLiveHero', '#adminConsoleLink'].forEach(sel => {
-      const a = $(sel);
-      if (a) a.href = url;
-    });
-  }).catch(() => {});
+  /* Public URLs: canonical file is Interna docs/public-sites.json, served from Cloudflare. */
+  function applyPublicSites(cfg) {
+    const adminUrl = cfg.adminConsole?.loginUrl || cfg.adminConsoleUrl;
+    if (adminUrl) {
+      ['#adminLive', '#adminLiveHero', '#adminConsoleLink'].forEach(sel => {
+        const a = $(sel);
+        if (a) a.href = adminUrl;
+      });
+    }
+    const apiDocs = cfg.apiStaging?.docsUrl;
+    if (apiDocs) {
+      const apiRow = document.querySelector('#links a[href*="interna-api-staging"]');
+      if (apiRow) apiRow.href = apiDocs;
+    }
+  }
+  fetch('https://interna-admin-demo.pages.dev/project-links.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(applyPublicSites)
+    .catch(() => fetch('data/site.json').then(r => r.json()).then(applyPublicSites))
+    .catch(() => {});
 
   /* ---------- Admin tour ---------- */
   const TOUR = [

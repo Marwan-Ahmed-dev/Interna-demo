@@ -28,7 +28,7 @@ docs/                 GitHub Pages root (Settings → Pages → main, /docs)
   index.html          the page
   css/ js/            styles and page logic (no build step, no dependencies)
   data/timeline.json  sprint, task, commit and pull request data
-  data/site.json      live admin URL and related links
+  data/site.json      fallback if Cloudflare project-links.json is unreachable
   img/                admin tour captures, Figma exports, app screenshots
   fonts/              Inter and Cairo (subsets, SIL Open Font License)
   app/                Flutter web build of the mobile app
@@ -67,8 +67,9 @@ GitHub Actions (`.github/workflows/deploy-admin-cloudflare.yml`) builds from the
 private **Interna** repo and deploys when `CLOUDFLARE_API_TOKEN` and
 `CLOUDFLARE_ACCOUNT_ID` are set. See `deploy/admin-console/README.md`.
 
-Live URL (default): https://interna-admin-demo.pages.dev/admin/login — also in
-`docs/data/site.json`.
+**Canonical URLs** are edited in the **Interna** repo:
+`docs/public-sites.json` (shown inside the admin console and published as
+`https://interna-admin-demo.pages.dev/project-links.json`).
 
 ## Hosting
 

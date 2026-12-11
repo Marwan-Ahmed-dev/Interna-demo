@@ -1,6 +1,10 @@
 {
+  "_note": "Fallback only. Canonical URLs live in Interna docs/public-sites.json and load from /project-links.json on Cloudflare.",
   "adminConsoleUrl": "https://interna-admin-demo.pages.dev/admin/login",
-  "adminConsoleSourceBranch": "front-end-web",
-  "flutterWebBranch": "front-end-flutter",
-  "apiStagingOrigin": "https://interna-api-staging.onrender.com"
+  "adminConsole": {
+    "loginUrl": "https://interna-admin-demo.pages.dev/admin/login"
+  },
+  "apiStaging": {
+    "docsUrl": "https://interna-api-staging.onrender.com/docs"
+  }
 }
