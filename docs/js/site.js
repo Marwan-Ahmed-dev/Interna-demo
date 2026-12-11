@@ -34,7 +34,7 @@
       steps: [
         'Press <b>Launch app</b>, then <b>Sign In</b>.',
         'Type the demo email and any password, then <b>Sign in</b>.',
-        'Explore Home, <b>Upload CV</b> (pick any PDF; the scan result is simulated), <b>Edit profile</b> and <b>Settings</b>.',
+        'Explore Home, the <b>internship catalog</b> (search and filters), <b>CV versions</b>, <b>Edit profile</b> and <b>Settings</b>.',
         'In Settings, switch to <b>العربية</b> to see the full right-to-left layout, or turn on dark mode.'
       ]
     },
@@ -43,7 +43,7 @@
       steps: [
         'Press <b>Launch app</b> (or <b>Restart app</b> if you were signed in as a student), then <b>Sign In</b>.',
         'Use an email that starts with <b>hr</b>, and any password.',
-        'Open the company dashboard, <b>Check Verification Status</b>, membership join requests, and the <b>Internships</b> and <b>Applications</b> tabs.',
+        'Open the company dashboard, <b>Check Verification Status</b>, membership join requests, and the <b>Internships</b> tab (try editing a posting to see revision confirmation).',
         'On the welcome screen, <b>Register Your Company</b> shows the company onboarding and evidence-upload flow.'
       ]
     }
@@ -212,7 +212,9 @@
         </div>`;
     }
     $('#sprintRail').addEventListener('click', e => { const b = e.target.closest('[data-sprint]'); if (b) showSprint(+b.dataset.sprint); });
-    showSprint(S.findIndex(s => s.status === 'Active') >= 0 ? S.findIndex(s => s.status === 'Active') - 1 : 0);
+    const active = S.findIndex(s => s.status === 'Active');
+    const initial = active >= 0 ? active : S.length - 1;
+    showSprint(initial);
     const prHtml = p => `<div class="pr"><span class="num">#${p.n}</span><div><div>${esc(p.title)}</div><div class="meta">@${esc(p.author)}${p.merged ? ' · merged ' + fmt(p.merged) : ' · open'}</div></div><span class="base">→ ${esc(p.base)}</span></div>`;
     $('#prList').innerHTML = data.prs.slice(0, 8).map(prHtml).join('');
     if (data.prs.length > 8) { const mb = $('#prMore'); mb.hidden = false; mb.textContent = `Show all ${data.prs.length} pull requests`; mb.onclick = () => { $('#prList').innerHTML = data.prs.map(prHtml).join(''); mb.hidden = true; }; }

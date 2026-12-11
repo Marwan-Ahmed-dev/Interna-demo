@@ -63,6 +63,7 @@ code{font-family:var(--mono);font-size:.86em;background:var(--bg-muted);border:1
 
 /* type helpers */
 .kicker{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--primary);margin-bottom:var(--s3)}
+.kicker .pill-done{display:inline-block;margin-left:.35rem;padding:.15rem .55rem;border-radius:999px;background:var(--primary-subtle);color:var(--text);font-size:.72rem;letter-spacing:.02em;text-transform:none;font-weight:600;border:1px solid var(--border)}
 .section{padding:var(--s9) 0}
 .section.tint{background:var(--bg-soft);border-block:1px solid var(--border)}
 h2{font-size:clamp(1.6rem,1.2rem + 1.4vw,2.25rem)}

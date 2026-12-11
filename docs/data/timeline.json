@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-11",
  "sprints": [
   {
    "id": "s1",
@@ -572,162 +572,270 @@
    "id": "s4",
    "name": "Sprint 4",
    "start": "2026-12-06",
-   "end": "2026-12-20",
-   "status": "Active",
-   "source": "Notion (Sprint 4 board)",
+   "end": "2026-12-11",
+   "status": "Done",
+   "source": "Notion (Sprint 4 board; export 11 Dec 2026)",
    "goal": "M3 Catalog/Search + CV Versions + Internship Revisions + Report Scaffold: student catalog search and filters, internship details screen, CV versioning, immutable internship revisions and HR material-edit flow, admin listing moderation, and Release 1 report submit/list scaffold.",
    "tasks": [
-    {
-     "title": "Build admin internship-reports scaffold and incoming queue view",
-     "owner": "Hana Abogabal",
-     "role": "Frontend (Web)",
-     "status": "To Do",
-     "due": "2026-12-18"
-    },
-    {
-     "title": "Build catalog search and filter API (keyword, category, skill, location, work mode, pagination)",
-     "owner": "George Sherif",
-     "role": "Backend",
-     "status": "To Do",
-     "due": "2026-12-11"
-    },
     {
      "title": "Add Release 1 Report migration and submit/list API (required internship_id FK only, RESTRICT)",
      "owner": "Nour Mohamed",
      "role": "Backend",
-     "status": "To Do",
+     "status": "Done",
      "due": "2026-12-13"
-    },
-    {
-     "title": "Link report rows to target listing details and reporter metadata",
-     "owner": "Hana Abogabal",
-     "role": "Frontend (Web)",
-     "status": "To Do",
-     "due": "2026-12-19"
-    },
-    {
-     "title": "Design HR material-edit and revision confirmation flow",
-     "owner": "Nour Magdy",
-     "role": "UI/UX",
-     "status": "In Progress",
-     "due": "2026-12-09"
-    },
-    {
-     "title": "Audit Sprint 4 screens for keyboard focus, labels, and 360/1280 px layouts",
-     "owner": "Nada Mohamed",
-     "role": "UI/UX",
-     "status": "To Do",
-     "due": "2026-12-14"
-    },
-    {
-     "title": "Write Sprint 4 integration and T04 acceptance tests (search, revisions, CV rules, report FK)",
-     "owner": "Marwan Ahmed",
-     "role": "Backend",
-     "status": "To Do",
-     "due": "2026-12-20"
     },
     {
      "title": "Build admin listing-moderation API (close/archive posting with audit reason)",
      "owner": "George Sherif",
      "role": "Backend",
-     "status": "To Do",
+     "status": "Done",
      "due": "2026-12-12"
     },
     {
-     "title": "Implement admin listing-moderation queue and close/archive actions",
-     "owner": "Roaa Mohamed",
-     "role": "Frontend (Web)",
-     "status": "To Do",
-     "due": "2026-12-17"
-    },
-    {
-     "title": "Design student catalog search, filters, and empty/expired states",
-     "owner": "Jumana Girgies",
-     "role": "UI/UX",
-     "status": "To Do",
-     "due": "2026-12-07"
-    },
-    {
-     "title": "Build student CV versions management UI (upload, replace, history, scan states)",
-     "owner": "Marwan Ali",
-     "role": "Frontend (Flutter)",
-     "status": "To Do",
-     "due": "2026-12-16"
-    },
-    {
-     "title": "Implement HR internship edit and revision confirmation flow in Flutter",
-     "owner": "Hamza",
-     "role": "Frontend (Flutter)",
-     "status": "To Do",
-     "due": "2026-12-18"
+     "title": "Build catalog search and filter API (keyword, category, skill, location, work mode, pagination)",
+     "owner": "George Sherif",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-12-11"
     },
     {
      "title": "Implement CV versioning API (atomic current replacement, owner/clean checks, reuse gateway)",
      "owner": "Nour Mohamed",
      "role": "Backend",
-     "status": "To Do",
+     "status": "Done",
      "due": "2026-12-13"
-    },
-    {
-     "title": "Design CV versions screen (current badge, history, replacement notice)",
-     "owner": "Nour Magdy",
-     "role": "UI/UX",
-     "status": "In Progress",
-     "due": "2026-12-08"
-    },
-    {
-     "title": "Connect admin moderation error, empty, loading, and access-denied states",
-     "owner": "Roaa Mohamed",
-     "role": "Frontend (Web)",
-     "status": "To Do",
-     "due": "2026-12-18"
-    },
-    {
-     "title": "Design internship details screen and report-listing modal",
-     "owner": "Jumana Girgies",
-     "role": "UI/UX",
-     "status": "To Do",
-     "due": "2026-12-08"
-    },
-    {
-     "title": "Design admin listing-moderation and internship-reports queue",
-     "owner": "Nada Mohamed",
-     "role": "UI/UX",
-     "status": "In Progress",
-     "due": "2026-12-09"
-    },
-    {
-     "title": "Build internship details screen and report-listing form in Flutter",
-     "owner": "Hamza",
-     "role": "Frontend (Flutter)",
-     "status": "To Do",
-     "due": "2026-12-17"
-    },
-    {
-     "title": "Build student internship catalog, search, and multi-filter UI in Flutter",
-     "owner": "Marwan Ali",
-     "role": "Frontend (Flutter)",
-     "status": "To Do",
-     "due": "2026-12-15"
     },
     {
      "title": "Implement immutable InternshipRevision API and material-edit guards",
      "owner": "Marwan Ahmed",
      "role": "Backend",
-     "status": "To Do",
+     "status": "Done",
      "due": "2026-12-12"
+    },
+    {
+     "title": "Write Sprint 4 integration and T04 acceptance tests (search, revisions, CV rules, report FK)",
+     "owner": "Marwan Ahmed",
+     "role": "Backend",
+     "status": "Done",
+     "due": "2026-12-20"
+    },
+    {
+     "title": "Build internship details screen and report-listing form in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-12-17"
+    },
+    {
+     "title": "Build student CV versions management UI (upload, replace, history, scan states)",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-12-16"
+    },
+    {
+     "title": "Build student internship catalog, search, and multi-filter UI in Flutter",
+     "owner": "Marwan Ali",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-12-15"
+    },
+    {
+     "title": "Implement HR internship edit and revision confirmation flow in Flutter",
+     "owner": "Hamza",
+     "role": "Frontend (Flutter)",
+     "status": "Done",
+     "due": "2026-12-18"
     },
     {
      "title": "Remove the legacy HTTP and mock API services and move their tests to the Dio client",
      "owner": "Hamza",
      "role": "Frontend (Flutter)",
-     "status": "To Do",
+     "status": "Done",
      "due": "2026-12-19"
+    },
+    {
+     "title": "Build admin internship-reports scaffold and incoming queue view",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-12-18"
+    },
+    {
+     "title": "Connect admin moderation error, empty, loading, and access-denied states",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-12-18"
+    },
+    {
+     "title": "Implement admin listing-moderation queue and close/archive actions",
+     "owner": "Roaa Mohamed",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-12-17"
+    },
+    {
+     "title": "Link report rows to target listing details and reporter metadata",
+     "owner": "Hana Abogabal",
+     "role": "Frontend (Web)",
+     "status": "Done",
+     "due": "2026-12-19"
+    },
+    {
+     "title": "Design CV versions screen (current badge, history, replacement notice)",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-12-08"
+    },
+    {
+     "title": "Design HR material-edit and revision confirmation flow",
+     "owner": "Nour Magdy",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-12-09"
+    },
+    {
+     "title": "Design admin listing-moderation and internship-reports queue",
+     "owner": "Nada Mohamed",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-12-09"
+    },
+    {
+     "title": "Design internship details screen and report-listing modal",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-12-08"
+    },
+    {
+     "title": "Design student catalog search, filters, and empty/expired states",
+     "owner": "Jumana Girgies",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-12-07"
+    },
+    {
+     "title": "Design the in-app Notifications screens (Student, HR & web header, EN/AR)",
+     "owner": "Nada Mohamed",
+     "role": "UI/UX",
+     "status": "Done",
+     "due": "2026-12-14"
     }
    ]
   }
  ],
  "commits": [
+  {
+   "branch": "backend",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "bb593eb",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/bb593eb7e0100597c7e134acee52d85389ecd615",
+   "msg": "Merge pull request #43 from Marwan-Ahmed-dev/fix/sprint4-report-fk-sqlite-migration",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "348d0c2",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/348d0c21ce7b86a885884b2c4f46ba800ac7aaa0",
+   "msg": "Merge pull request #42 from Marwan-Ahmed-dev/fix/sprint4-search-multi-filters",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "0926334",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/09263344122458eb920b0ce2adc2f7b64e9d07f5",
+   "msg": "Merge pull request #40 from Marwan-Ahmed-dev/fix/sprint4-report-fk-restrict",
+   "merge": true
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "9f1d580",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/9f1d58058dd50a25fe2bf08bd5bd68b3cbe9e2f3",
+   "msg": "Merge pull request #41 from Marwan-Ahmed-dev/fix/sprint4-catalog-multifilter",
+   "merge": true
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-12-11",
+   "handle": "hamzmo2117",
+   "sha": "077dd40",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/077dd40f3bc044d1666d82e2a9f2d97f2de8f4be",
+   "msg": "feat(internships): add details, report, HR edit flows, and migrate tests to Dio",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ali-1",
+   "sha": "c9d845f",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c9d845fde16c652023d728c3cee3860329b13201",
+   "msg": "feat(student): build CV versions management UI and fix web bytes upload",
+   "merge": false
+  },
+  {
+   "branch": "front-end-flutter",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ali-1",
+   "sha": "0aa5b4c",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/0aa5b4c32709f63580aa0755565369085b6d8d5a",
+   "msg": "feat(student): implement internship catalog, search, and multi-filter UI",
+   "merge": false
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "0347a70",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/0347a70a99630b2b268e79e5569899d51f68130a",
+   "msg": "Merge pull request #39 from Marwan-Ahmed-dev/fix/sprint4-admin-queue-polish",
+   "merge": true
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "97a43a5",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/97a43a5aefe45a98ecb61f2ea57b9314bde031bd",
+   "msg": "Merge pull request #37 from Marwan-Ahmed-dev/feat/admin-internship-reports-queue",
+   "merge": true
+  },
+  {
+   "branch": "front-end-web",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "513c13a",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/513c13a4c0bbe308d820ae1ab52332f8af199735",
+   "msg": "Merge pull request #35 from Marwan-Ahmed-dev/feat/admin-listing-moderation-queue",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "4316e63",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/4316e63a2775e45aaa8c00f84c870a2895d8c659",
+   "msg": "Merge branch 'test/sprint4-integration-t04' into backend",
+   "merge": true
+  },
+  {
+   "branch": "backend",
+   "date": "2026-12-11",
+   "handle": "Marwan-Ahmed-dev",
+   "sha": "c209ed8",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/commit/c209ed88d465c5bdb8fba818fc7d3be3596f7c11",
+   "msg": "Merge pull request #34 from Marwan-Ahmed-dev/test/sprint4-integration-t04",
+   "merge": true
+  },
   {
    "branch": "backend",
    "date": "2026-12-07",
@@ -1396,6 +1504,118 @@
   }
  ],
  "prs": [
+  {
+   "n": 43,
+   "title": "Make the report FK restrict migration work on SQLite",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/43"
+  },
+  {
+   "n": 42,
+   "title": "Support comma-separated skill and location catalog filters",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/42"
+  },
+  {
+   "n": 41,
+   "title": "fix catalog multi-filter search and localize catalog/CV screens",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-flutter",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/41"
+  },
+  {
+   "n": 40,
+   "title": "Enforce RESTRICT on report internship foreign keys",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/40"
+  },
+  {
+   "n": 39,
+   "title": "Polish Sprint 4 admin queue navigation and status UI",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/39"
+  },
+  {
+   "n": 38,
+   "title": "Link internship report rows to listing details and show reporter name and role",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/38"
+  },
+  {
+   "n": 37,
+   "title": "Add admin internship reports scaffold and incoming queue view",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/37"
+  },
+  {
+   "n": 36,
+   "title": "Show loading, empty, error, and access-denied states on the moderation queue",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/36"
+  },
+  {
+   "n": 35,
+   "title": "Add admin listing moderation queue with close and archive actions",
+   "author": "Marwan-Ahmed-dev",
+   "base": "front-end-web",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/35"
+  },
+  {
+   "n": 34,
+   "title": "Record Sprint 4 T04 acceptance results and cover admin report queue metadata",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/34"
+  },
+  {
+   "n": 33,
+   "title": "Document immutable internship revisions and cover successive material edits",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-11",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/33"
+  },
+  {
+   "n": 32,
+   "title": "fix: repair Sprint 4 CV versioning and remove broken backend commits",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-09",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/32"
+  },
+  {
+   "n": 31,
+   "title": "Sprint 4: immutable internship revisions, material-edit guards and S4 integration tests",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-09",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/31"
+  },
+  {
+   "n": 30,
+   "title": "Add catalog search API and admin listing moderation",
+   "author": "Marwan-Ahmed-dev",
+   "base": "backend",
+   "merged": "2026-12-09",
+   "url": "https://github.com/Marwan-Ahmed-dev/Interna/pull/30"
+  },
   {
    "n": 29,
    "title": "Sprint 3 task 4: race tests and exit checklist (T01.6, T02.7, T02.8)",
