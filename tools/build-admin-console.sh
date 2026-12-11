@@ -20,7 +20,14 @@ mkdir -p "$OUT"
   npm ci
   VITE_API_BASE_URL= npm run build
   cp -a dist/. "$OUT/"
+  cp cloudflare/public/_redirects "$OUT/_redirects"
 )
 
-cp "$ROOT/deploy/admin-console/public/_redirects" "$OUT/_redirects"
-echo "Built admin console → $OUT"
+if [[ -d "$ADMIN_DIR/cloudflare/functions" ]]; then
+  rm -rf "$ROOT/deploy/admin-console/functions"
+  cp -a "$ADMIN_DIR/cloudflare/functions" "$ROOT/deploy/admin-console/functions"
+else
+  echo "Warning: missing $ADMIN_DIR/cloudflare/functions" >&2
+fi
+
+echo "Built admin console → $OUT (project-links.json + API middleware)"
