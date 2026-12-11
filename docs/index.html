@@ -136,7 +136,8 @@
           <div class="role-body">
             <h3><svg class="ic"><use href="#i-shield"/></svg>University admin</h3>
             <p>Company verification with a five-point checklist, listing moderation, internship report queues, account suspension and the audit log.</p>
-            <a class="btn btn-secondary" href="#admin">Start the guided tour <svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-primary" id="adminLive" href="https://interna-admin-demo.pages.dev/admin/login" target="_blank" rel="noopener">Open live console <svg class="ic"><use href="#i-ext"/></svg></a>
+            <a class="btn btn-secondary" href="#admin">Screenshot tour <svg class="ic"><use href="#i-arrow"/></svg></a>
           </div>
         </li>
       </ul>
@@ -155,7 +156,7 @@
         </div>
         <div class="creds" id="creds"></div>
         <ol class="steps" id="appSteps"></ol>
-        <p class="note"><svg class="ic"><use href="#i-info"/></svg><span><strong>Demo build.</strong> Two small changes exist only in this web build, not in the team's branch: the CV picker uses the file name, because browsers have no file paths, and an email that starts with <code>hr</code> opens the HR side of the mock data.</span></p>
+        <p class="note"><svg class="ic"><use href="#i-info"/></svg><span><strong>Demo build.</strong> Compiled from <code>front-end-flutter</code> with <code>USE_MOCK_API=true</code> (fixture data in the browser). CV upload uses file bytes on web; use demo controls in mock mode where shown.</span></p>
         <div class="apk" id="apk"></div>
       </div>
       <div class="phone-col">
@@ -186,7 +187,10 @@
           <p class="kicker">Admin console</p>
           <h2>A guided tour of the admin console</h2>
         </div>
-        <p class="section-lead">The React and Vite console from the <code>front-end-web</code> branch. Each step is a capture of the console running against the backend with the project's synthetic demo seed. Click the highlighted area or use the buttons.</p>
+        <p class="section-lead">The React and Vite console from <code>interna-admin-Sprint3</code> on <code>front-end-web</code>. The live build on Cloudflare talks to staging over a same-origin <code>/api</code> proxy. Below is a screenshot tour of the same screens.</p>
+        <p class="admin-live-actions">
+          <a class="btn btn-primary" id="adminLiveHero" href="https://interna-admin-demo.pages.dev/admin/login" target="_blank" rel="noopener">Open live admin console <svg class="ic"><use href="#i-ext"/></svg></a>
+        </p>
       </div>
       <div class="tour" id="tour">
         <div class="tour-stage">
@@ -207,7 +211,7 @@
           <div class="tour-dots" id="tourDots"></div>
         </aside>
       </div>
-      <p class="fine">There is no live admin sign-in on this page on purpose. Admin accounts need MFA, and no admin password is published here.</p>
+      <p class="fine" id="adminLiveNote">The live console uses the staging API. Admin accounts require MFA; use team staging credentials — nothing is published on this demo page.</p>
     </div>
   </section>
 
@@ -349,6 +353,10 @@
         </div>
       </div>
       <div class="links" id="links">
+        <a class="link-row" id="adminConsoleLink" href="https://interna-admin-demo.pages.dev/admin/login" target="_blank" rel="noopener">
+          <svg class="ic ic-box"><use href="#i-shield"/></svg>
+          <span><strong>Admin console (live)</strong><small>React app on Cloudflare Pages, backed by staging through a same-origin API proxy.</small></span>
+          <svg class="ic go"><use href="#i-ext"/></svg></a>
         <a class="link-row" href="https://interna-api-staging.onrender.com/docs" target="_blank" rel="noopener">
           <svg class="ic ic-box"><use href="#i-code"/></svg>
           <span><strong>API docs (Swagger)</strong><small>Staging server on Render's free plan. It may be asleep or paused, so the first load can take a minute.</small></span>

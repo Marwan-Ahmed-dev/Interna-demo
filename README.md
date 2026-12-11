@@ -13,7 +13,7 @@ reports and the audit trail.
 | --- | --- |
 | Try it as… | Entry points for the Student, HR and Admin roles. |
 | Mobile app | The Flutter app (`front-end-flutter`) compiled for the web and shown in a phone frame. It runs on the app's built-in mock data, so it needs no server. An Android APK of the same build can be downloaded with a QR code. |
-| Admin console | A guided tour of the React + Vite admin console (`front-end-web`), captured from the console running against the backend with the synthetic DEMO seed. |
+| Admin console | Live React admin (`interna-admin-Sprint3` on Cloudflare Pages, staging API) plus an on-page screenshot tour. |
 | Design | The clickable Figma prototype (Student, Company/HR, Admin, Student web), embedded from https://www.figma.com/design/q8b5sx9TlF0b1NStb7tAPx/Interna, and the latest screens. |
 | Timeline | Sprints, tasks per person (Notion) and commits / pull requests per GitHub handle. |
 | Architecture | Diagram of the apps, the FastAPI backend and PostgreSQL 16, with links to the API docs and the source. |
@@ -28,36 +28,50 @@ docs/                 GitHub Pages root (Settings → Pages → main, /docs)
   index.html          the page
   css/ js/            styles and page logic (no build step, no dependencies)
   data/timeline.json  sprint, task, commit and pull request data
+  data/site.json      live admin URL and related links
   img/                admin tour captures, Figma exports, app screenshots
   fonts/              Inter and Cairo (subsets, SIL Open Font License)
   app/                Flutter web build of the mobile app
   downloads/          Android APK (arm64) and its QR code
+deploy/
+  admin-console/      Cloudflare Pages bundle (functions + built `dist/`)
 tools/
-  flutter-web-demo.patch   the two demo-only changes applied before building
+  build-flutter-web-demo.sh   build Flutter web into docs/app/
+  build-admin-console.sh      build admin into deploy/admin-console/dist/
+  apply_flutter_demo_patch.py   demo-only mock HR login (applied at build time)
+  flutter-web-demo.patch        legacy reference (use the Python script instead)
 ```
 
 ## Rebuilding the mobile app
 
-The web build and the APK are made from `front-end-flutter` with two small
-demo-only changes (`tools/flutter-web-demo.patch`):
-
-1. The CV picker uses the file name on the web, because browsers do not expose
-   file paths.
-2. In mock mode, signing in with an address that starts with `hr` opens the HR
-   area.
+From this repo (needs Flutter and a clone of **Interna** on `front-end-flutter`):
 
 ```bash
-git apply /path/to/Interna-demo/tools/flutter-web-demo.patch
-flutter build web --release --base-href /Interna-demo/app/ \
-  --dart-define=ENV=local --dart-define=USE_MOCK_API=true --no-web-resources-cdn
-flutter build apk --release --split-per-abi --target-platform android-arm64 \
-  --dart-define=ENV=local --dart-define=USE_MOCK_API=true
+bash tools/build-flutter-web-demo.sh
 ```
 
-Copy `build/web` to `docs/app/` and the APK to
-`docs/downloads/interna-android-arm64.apk`.
+The script applies `tools/flutter-web-demo.patch` (mock sign-in with an email
+starting with `hr` opens the HR role on the demo site only), then builds with
+`USE_MOCK_API=true`.
+
+For an APK, run the same defines on `front-end-flutter` and copy the arm64 APK
+to `docs/downloads/interna-android-arm64.apk`.
+
+## Admin console on Cloudflare
+
+```bash
+bash tools/build-admin-console.sh   # needs Interna on front-end-web
+```
+
+GitHub Actions (`.github/workflows/deploy-admin-cloudflare.yml`) builds from the
+private **Interna** repo and deploys when `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID` are set. See `deploy/admin-console/README.md`.
+
+Live URL (default): https://interna-admin-demo.pages.dev/admin/login — also in
+`docs/data/site.json`.
 
 ## Hosting
 
-GitHub Pages serves `docs/` from the `main` branch. There is no workflow and no
-build step.
+GitHub Pages serves `docs/` from the `main` branch (landing + Flutter web).
+The admin SPA is on Cloudflare Pages; the workflow deploys it on push when secrets
+are configured.

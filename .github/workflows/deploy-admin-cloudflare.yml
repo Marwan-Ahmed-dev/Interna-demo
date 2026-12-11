@@ -1,0 +1,47 @@
+name: Deploy admin console to Cloudflare Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/deploy-admin-cloudflare.yml'
+      - 'deploy/admin-console/**'
+      - 'tools/build-admin-console.sh'
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout demo site
+        uses: actions/checkout@v4
+
+      - name: Checkout Interna (front-end-web)
+        uses: actions/checkout@v4
+        with:
+          repository: Marwan-Ahmed-dev/Interna
+          ref: front-end-web
+          path: interna
+          token: ${{ secrets.INTERNA_READ_TOKEN }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: interna/interna-admin-Sprint3/package-lock.json
+
+      - name: Build admin console
+        run: |
+          INTERNA_REPO="$GITHUB_WORKSPACE/interna" bash tools/build-admin-console.sh
+
+      - name: Publish to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: deploy/admin-console
+          command: pages deploy dist --project-name=interna-admin-demo

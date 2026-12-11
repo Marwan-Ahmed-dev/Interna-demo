@@ -3,32 +3,34 @@
     {
       "id": "3a2b1c0d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
       "title": "Flutter Mobile Intern",
-      "description": "Join the mobile team and ship features used by students.",
+      "description": "Join the mobile team and ship features used by students across Egypt.",
       "category": "software",
       "required_skills": [
         "Flutter",
-        "Dart"
+        "Dart",
+        "Firebase"
       ],
       "preferred_skills": [
-        "Firebase"
+        "REST",
+        "Git"
       ],
       "study_requirements": "Third or fourth year student.",
       "location": "Cairo",
       "work_mode": "hybrid",
-      "deadline_at": "2026-12-01T18:00:00Z",
+      "deadline_at": "2027-06-01T18:00:00Z",
       "display_timezone": "Africa/Cairo",
-      "planned_start_date": "2027-01-10",
-      "planned_end_date": "2027-04-10",
+      "planned_start_date": "2027-07-01",
+      "planned_end_date": "2027-10-01",
       "weekly_hours": 20,
-      "stipend_amount": 4000.0,
+      "stipend_amount": 5000.0,
       "stipend_currency": "EGP",
       "state": "published",
       "company": {
         "id": "8b7a6c5d-4e3f-2a1b-0c9d-8e7f6a5b4c3d",
-        "display_name": "Nile Software"
+        "display_name": "Interna Demo Labs"
       },
       "revision_no": 1,
-      "published_at": "2026-10-20T12:00:00Z",
+      "published_at": "2026-12-09T12:00:00Z",
       "applications_count": 4
     },
     {
@@ -38,19 +40,19 @@
       "category": "software",
       "required_skills": [
         "Python",
-        "SQL"
+        "SQL",
+        "FastAPI"
       ],
       "preferred_skills": [
-        "FastAPI",
         "Docker"
       ],
       "study_requirements": "Computer Engineering or Computer Science student.",
       "location": "Alexandria",
       "work_mode": "remote",
-      "deadline_at": "2026-12-15T18:00:00Z",
+      "deadline_at": "2027-06-15T18:00:00Z",
       "display_timezone": "Africa/Cairo",
-      "planned_start_date": "2027-02-01",
-      "planned_end_date": "2027-05-01",
+      "planned_start_date": "2027-07-10",
+      "planned_end_date": "2027-10-10",
       "weekly_hours": 25,
       "stipend_amount": 5000.0,
       "stipend_currency": "EGP",
@@ -60,14 +62,238 @@
         "display_name": "Delta Cloud Labs"
       },
       "revision_no": 2,
-      "published_at": "2026-10-22T10:30:00Z",
+      "published_at": "2026-12-08T10:30:00Z",
       "applications_count": 9
+    },
+    {
+      "id": "c1000003-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "Cloud & Network Intern",
+      "description": "Configure enterprise VLANs, Linux servers, and AWS VPC networking with senior engineers.",
+      "category": "networking",
+      "required_skills": [
+        "CCNA",
+        "Linux",
+        "AWS"
+      ],
+      "preferred_skills": [
+        "Terraform"
+      ],
+      "study_requirements": "Communications or Computer Engineering student.",
+      "location": "New Cairo",
+      "work_mode": "onsite",
+      "deadline_at": "2027-05-20T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2027-06-15",
+      "planned_end_date": "2027-09-15",
+      "weekly_hours": 30,
+      "stipend_amount": 4500.0,
+      "stipend_currency": "EGP",
+      "state": "published",
+      "company": {
+        "id": "9b7a6c5d-4e3f-2a1b-0c9d-8e7f6a5b4c3d",
+        "display_name": "Delta Systems Demo"
+      },
+      "revision_no": 1,
+      "published_at": "2026-12-07T09:00:00Z",
+      "applications_count": 6
+    },
+    {
+      "id": "c1000004-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "Mobile Developer Intern",
+      "description": "Develop cross-platform Flutter modules, REST integrations, and automated widget tests.",
+      "category": "software",
+      "required_skills": [
+        "Flutter",
+        "REST",
+        "Git"
+      ],
+      "preferred_skills": [
+        "Dart"
+      ],
+      "study_requirements": "Computer Science undergraduate.",
+      "location": "Cairo",
+      "work_mode": "hybrid",
+      "deadline_at": "2027-06-30T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2027-07-15",
+      "planned_end_date": "2027-10-15",
+      "weekly_hours": 24,
+      "stipend_amount": 4800.0,
+      "stipend_currency": "EGP",
+      "state": "published",
+      "company": {
+        "id": "3c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+        "display_name": "Nile Tech Demo"
+      },
+      "revision_no": 1,
+      "published_at": "2026-12-06T14:00:00Z",
+      "applications_count": 11
+    },
+    {
+      "id": "c1000005-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "SOC & Cybersecurity Analyst Intern",
+      "description": "Assist with SIEM alert triage, vulnerability assessments, and incident response playbooks.",
+      "category": "cybersecurity",
+      "required_skills": [
+        "SIEM",
+        "Linux",
+        "Network Security"
+      ],
+      "preferred_skills": [
+        "Python"
+      ],
+      "study_requirements": "Cybersecurity or Computer Science student.",
+      "location": "Giza",
+      "work_mode": "onsite",
+      "deadline_at": "2027-07-01T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2027-08-01",
+      "planned_end_date": "2027-11-01",
+      "weekly_hours": 32,
+      "stipend_amount": 5500.0,
+      "stipend_currency": "EGP",
+      "state": "published",
+      "company": {
+        "id": "4c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+        "display_name": "ShieldCore Security"
+      },
+      "revision_no": 1,
+      "published_at": "2026-12-05T11:00:00Z",
+      "applications_count": 5
+    },
+    {
+      "id": "c1000006-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "Data Science & AI Intern",
+      "description": "Train and evaluate NLP models and build analytics dashboards with Python and SQL.",
+      "category": "data_ai",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "PyTorch"
+      ],
+      "preferred_skills": [
+        "Pandas"
+      ],
+      "study_requirements": "Data Science, AI, or Mathematics student.",
+      "location": "Cairo",
+      "work_mode": "remote",
+      "deadline_at": "2027-07-10T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2027-08-01",
+      "planned_end_date": "2027-11-01",
+      "weekly_hours": 20,
+      "stipend_amount": 6000.0,
+      "stipend_currency": "EGP",
+      "state": "published",
+      "company": {
+        "id": "5c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+        "display_name": "Kemet AI Labs"
+      },
+      "revision_no": 1,
+      "published_at": "2026-12-04T15:00:00Z",
+      "applications_count": 14
+    },
+    {
+      "id": "c1000007-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "Product Design (UI/UX) Intern",
+      "description": "Design mobile and web user journeys in Figma and run usability testing sessions.",
+      "category": "ui_ux",
+      "required_skills": [
+        "Figma",
+        "Prototyping",
+        "Design Systems"
+      ],
+      "preferred_skills": [
+        "User Research"
+      ],
+      "study_requirements": "Design, HCI, or Computer Science student.",
+      "location": "New Cairo",
+      "work_mode": "hybrid",
+      "deadline_at": "2027-07-15T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2027-08-10",
+      "planned_end_date": "2027-11-10",
+      "weekly_hours": 24,
+      "stipend_amount": 4200.0,
+      "stipend_currency": "EGP",
+      "state": "published",
+      "company": {
+        "id": "6c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+        "display_name": "Nile Studio"
+      },
+      "revision_no": 1,
+      "published_at": "2026-12-03T13:00:00Z",
+      "applications_count": 8
+    },
+    {
+      "id": "c1000008-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "Web Development Intern",
+      "description": "Build accessible React and TypeScript web applications for enterprise dashboards.",
+      "category": "software",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS"
+      ],
+      "preferred_skills": [
+        "Git"
+      ],
+      "study_requirements": "Third or fourth year CS student.",
+      "location": "Giza",
+      "work_mode": "remote",
+      "deadline_at": "2027-07-20T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2027-08-15",
+      "planned_end_date": "2027-11-15",
+      "weekly_hours": 20,
+      "stipend_amount": 4600.0,
+      "stipend_currency": "EGP",
+      "state": "published",
+      "company": {
+        "id": "7c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+        "display_name": "Pharos Digital"
+      },
+      "revision_no": 1,
+      "published_at": "2026-12-02T16:00:00Z",
+      "applications_count": 7
+    },
+    {
+      "id": "c1000009-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+      "title": "Flutter Intern (Summer)",
+      "description": "Build Flutter screens for a student-facing summer project with mentorship from senior engineers.",
+      "category": "software",
+      "required_skills": [
+        "Flutter",
+        "Dart",
+        "UI"
+      ],
+      "preferred_skills": [
+        "Firebase"
+      ],
+      "study_requirements": "Undergraduate computer science student.",
+      "location": "Cairo",
+      "work_mode": "hybrid",
+      "deadline_at": "2026-11-30T18:00:00Z",
+      "display_timezone": "Africa/Cairo",
+      "planned_start_date": "2026-07-01",
+      "planned_end_date": "2026-09-01",
+      "weekly_hours": 25,
+      "stipend_amount": 4000.0,
+      "stipend_currency": "EGP",
+      "state": "expired",
+      "company": {
+        "id": "9c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f",
+        "display_name": "Orbit Media"
+      },
+      "revision_no": 1,
+      "published_at": "2026-10-01T10:00:00Z",
+      "applications_count": 19
     }
   ],
   "meta": {
     "page": 1,
     "page_size": 20,
-    "total": 2,
+    "total": 9,
     "pages": 1
   }
 }

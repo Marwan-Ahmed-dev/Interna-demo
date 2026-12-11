@@ -1,0 +1,6 @@
+{
+  "adminConsoleUrl": "https://interna-admin-demo.pages.dev/admin/login",
+  "adminConsoleSourceBranch": "front-end-web",
+  "flutterWebBranch": "front-end-flutter",
+  "apiStagingOrigin": "https://interna-api-staging.onrender.com"
+}

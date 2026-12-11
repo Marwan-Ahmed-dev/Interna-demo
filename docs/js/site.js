@@ -86,6 +86,16 @@
       <p>${esc(a.note)}</p><a class="dl" href="${esc(a.file)}" download><svg class="ic"><use href="#i-download"/></svg>Download the APK</a></div></div>`;
   }).catch(() => {});
 
+  /* Site config (live admin URL, etc.) */
+  fetch('data/site.json').then(r => r.json()).then(cfg => {
+    const url = cfg.adminConsoleUrl;
+    if (!url) return;
+    ['#adminLive', '#adminLiveHero', '#adminConsoleLink'].forEach(sel => {
+      const a = $(sel);
+      if (a) a.href = url;
+    });
+  }).catch(() => {});
+
   /* ---------- Admin tour ---------- */
   const TOUR = [
     {img:'01-login', url:'/admin/login', t:'Admin sign-in', d:'Administrators sign in with email and password. Real admin accounts must also pass MFA (an authenticator code, with single-use recovery codes as a fallback). This capture used the staging test-admin account, which is allowed to skip MFA outside production.', hot:[63.61,59.33,23.33,4.78]},
